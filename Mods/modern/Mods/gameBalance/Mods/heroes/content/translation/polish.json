@@ -1,0 +1,11 @@
+{
+	"hero.highlands-town.modern.a_daive.specialty.description": "Zwiększa atak i obronę obrońców i strażników gór o 10% za każde pełne 1 poz. bohatera. Zwiększa również ich szybkość o 1.",
+	"hero.highlands-town.modern.b_richmond.specialty.description": "Zwiększa atak i obronę sokołów i sokołów burzowych o 20% za każde pełne 4 poz. bohatera. Zwiększa również ich szybkość o 1.",
+	"hero.highlands-town.modern.c_harrigan.specialty.description": "Zwiększa atak i obronę włóczników i harpunników o 20% za każde pełne 2 poz. bohatera. Zwiększa również ich szybkość o 1.",
+	"hero.highlands-town.modern.d_austin.specialty.description": "Zwiększa atak i obronę balist o 30% za każde pełne 5 poz. bohatera.",
+	"hero.highlands-town.modern.f_gestalt.specialty.description": "Zwiększa atak i obronę silnorękich i berserkerów o 20% za każde pełne 2 poz. bohatera. Zwiększa również ich szybkość o 1.",
+	"hero.highlands-town.modern.h_craighill.specialty.description": "Zwiększa atak i obronę gladiatorów i ognistych gladiatorów o 20% za każde pełne 2 poz. bohatera. Zwiększa również ich szybkość o 1.",
+	"hero.highlands-town.modern.k_cynthia.specialty.description": "Zwiększa obrażenia zaklęcia Lodowy pocisk o 10% za każde pełne N poziomów bohatera, gdzie N to poziom jednostki docelowej (minimum 1).",
+	"hero.highlands-town.modern.l_astride.specialty.description": "Zwiększa obrażenia zaklęcia Kula ognia o 10% za każde pełne N poziomów bohatera, gdzie N to poziom jednostki docelowej (minimum 1).",
+	"hero.highlands-town.modern.o_melisa.specialty.description": "Zwiększa siłę odbicia obrażeń zaklęcia Ognista tarcza o 10% za każde pełne N poziomów bohatera, gdzie N to poziom jednostki docelowej (minimum 1). Maksymalna wartość odbicia: 100%."
+}

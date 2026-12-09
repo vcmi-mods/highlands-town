@@ -1,0 +1,41 @@
+{
+	"name": "Heroes",
+	"description": "Change the HotA balance for Highlands faction.",
+	"modType": "Mechanics",
+	"author": "Kuririn, avatar, wnukos, Karyoplasma",
+	"contact": "http://forum.df2.ru/index.php?showtopic=32286",
+	"version": "1.1",
+	"heroes": [
+		"config/highlands/heroes.json"
+	],
+	"chinese": {
+		"name": "英雄",
+		"description": "和HotA类似的英雄特长加成。"
+	},
+	"czech": {
+		"name": "Hrdinové",
+		"description": "Změňte vyváženost HotA pro frakci Highlands."
+	},
+	"german": {
+		"name": "Helden",
+		"description": "Ändert die Balance in HotA für die Hochland-Fraktion."
+	},
+	"french": {
+		"name": "Héros",
+		"description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres."
+	},
+	"russian": {
+		"name": "Герои",
+		"description": "Измените баланс HotA для фракции Хайлендс."
+	},
+	"polish": {
+		"name": "Balans bohaterów (HotA)",
+		"description": "Zmiany z uwzględnieniem balansu HotA.",
+		"translations": [
+			"translation/polish.json"
+		]
+	},
+	"depends": [
+		"highlands-town.modern"
+	]
+}

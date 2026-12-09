@@ -1,0 +1,98 @@
+{
+	"highlands-town.modern:a_daive": {
+		"specialty": {
+			"creatureLevel": 1,
+			"stepSize": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of allied Defenders and Mountain Guards by 1 and their Attack and Defense skills by 10% for every level (rounded down)."
+			}
+		}
+	},
+	"highlands-town.modern:b_richmond": {
+		"texts": {
+			"specialty": {
+				"description": "Increases Speed of any Snow Falcons and Blizzard Falcons by 1 and their Attack and Defense skills by 20% for every 4 levels (rounded down)."
+			}
+		},
+		"specialty": {
+			"creatureLevel": 4,
+			"stepSize": 20
+		}
+	},
+	"highlands-town.modern:c_harrigan": {
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of allied Javeliners and Harpooners by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded down)."
+			}
+		},
+		"specialty": {
+			"creatureLevel": 2,
+			"stepSize": 20
+		}
+	},
+	"highlands-town.modern:f_gestalt": {
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of allied Brutes and Berserks by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded down)."
+			}
+		},
+		"specialty": {
+			"creatureLevel": 2,
+			"stepSize": 20
+		}
+	},
+	"highlands-town.modern:h_craighill": {
+		"texts": {
+			"specialty": {
+				"description": "Increases the Speed of allied Gladiators and Flame Gladiators by 1 and their Attack and Defense skills by 20% for every 2 levels (rounded down)."
+			}
+		},
+		"specialty": {
+			"creatureLevel": 2,
+			"stepSize": 20
+		}
+	},
+	"highlands-town.modern:d_austin": {
+		"specialty": {
+			"creatureLevel": 5,
+			"stepSize": 30
+		},
+		"texts": {
+			"specialty": {
+				"description": "Increases the Ballista's Attack and Defense skills by 30% for every 5 levels (rounded down)."
+			}
+		}
+	},
+	"highlands-town.modern:k_cynthia": {
+		"specialty": {
+			"spellScalingVal": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Ice Bolt with damage increased by 10% for each full group of N hero levels, where N is the target creature’s level (minimum 1)."
+			}
+		}
+	},
+	"highlands-town.modern:l_astride": {
+		"specialty": {
+			"spellScalingVal": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Fireball with damage increased by 10% for each full group of N hero levels, where N is the target creature’s level (minimum 1)."
+			}
+		}
+	},
+	"highlands-town.modern:o_melisa": {
+		"specialty": {
+			"spellScalingVal": 10
+		},
+		"texts": {
+			"specialty": {
+				"description": "Casts Fire Shield with effect increased by 10% for each full group of N hero levels, where N is the target creature’s level (minimum 1). Maximum reflection: 100%."
+			}
+		}
+	}
+}

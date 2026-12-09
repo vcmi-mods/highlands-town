@@ -99,6 +99,7 @@
 	"building.highlands-town.highlands.special3.name" : "Runic Shrine Level 1",
 	"building.highlands-town.highlands.special4.description" : "Runic Shrine Level 2 allows heroes who have mastered runes to gain the effects of an additional Level 2 rune in combat.",
 	"building.highlands-town.highlands.special4.name" : "Runic Shrine Level 2",
+	"building.highlands-town.highlands.special5.bonus.2" : "{Extra Runes}\nGain an additional 2 Attack, 2 Defense, and 1 Speed.",
 	"building.highlands-town.highlands.special5.description" : "Runic Shrine Level 3 allows heroes who have mastered runes to gain the effects of an additional Level 3 rune in combat. It provides one defence for each visiting hero as well.",
 	"building.highlands-town.highlands.special5.name" : "Runic Shrine Level 3",
 	"building.highlands-town.highlands.special5.rewards.0" : "You visited the Runic Shrine, and under the influence of the ancestors' spirit, you felt your own strength increase, which increased your defense by 1.",

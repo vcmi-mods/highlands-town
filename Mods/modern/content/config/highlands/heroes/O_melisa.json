@@ -1,0 +1,51 @@
+{
+	"o_melisa": {
+		"class": "bpyromancer",
+		"female": true,
+		"texts": {
+			"name": "Melisa",
+			"biography": "Melisa claims that she was the only surviour of a catastrophe. She used to experience a deadly volcanic eruption in Kreegan when she was young. After that, she started to learn fire magic, and hope she can make the devastation once again, by using her own ability. ",
+			"specialty": {
+				"description": "Casts Fire Shield with effect increased by 3% for each full group of N hero levels, where N is the target creature’s level (minimum 1). Maximum reflection: 100%.",
+				"tooltip": "Spell bonus: Fire Shield",
+				"name": "Fire Shield"
+			}
+		},
+		"images": {
+			"specialtySmall": "highlands/heroes/melisa/skill32-15",
+			"specialtyLarge": "highlands/heroes/melisa/skill15",
+			"large": "highlands/heroes/melisa/HPL006PY",
+			"small": "highlands/heroes/melisa/HPS006PY"
+		},
+		"spellbook": [
+			"fireShield"
+		],
+		"army": [
+			{
+				"creature": "bdefender",
+				"max": 20,
+				"min": 15
+			},
+			{
+				"creature": "bjaveliner",
+				"max": 8,
+				"min": 5
+			},
+			{
+				"creature": "bbrute",
+				"max": 4,
+				"min": 2
+			}
+		],
+		"skills": [
+			{
+				"level": "advanced",
+				"skill": "fireMagic"
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "fireShield",
+			"spellScalingVal": 3
+		}
+	}
+}

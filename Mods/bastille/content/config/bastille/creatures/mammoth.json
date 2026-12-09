@@ -1,0 +1,217 @@
+{
+	"bomammoth": {
+		"description": "Mammoth Centaurs combine ranged warfare with siege work. Their missiles are equally effective in melee, and they can help bring down fortifications.",
+		"name": {
+			"plural": "Mammoth Centaurs",
+			"singular": "Mammoth Centaur"
+		},
+		"advMapAmount": {
+			"max": 12,
+			"min": 5
+		},
+		"faction": "bastille-old",
+		"aiValue": 1974,
+		"attack": 15,
+		"cost": {
+			"gold": 1000
+		},
+		"damage": {
+			"max": 20,
+			"min": 16
+		},
+		"defense": 16,
+		"fightValue": 1704,
+		"graphics": {
+			"animation": "bastille/battle/creatures/CFG6.def",
+			"map": "bastille/map/creatures/AVWC160.def",
+			"iconSmall": "bastille/iconsSmall/creatures/CPrS160B.png",
+			"iconLarge": "bastille/iconsBig/creatures/CPrL160B.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"missile": {
+				"projectile": "PCYCLBX.DEF",
+				"attackClimaxFrame": 16,
+				"offset": {
+					"upperX": 38,
+					"upperY": -65,
+					"middleX": 36,
+					"middleY": -59,
+					"lowerX": 21,
+					"lowerY": -50
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"hitPoints": 90,
+		"level": 6,
+		"shots": 12,
+		"upgrades": [
+			"bomammothlord"
+		],
+		"sound": {
+			"attack": "bastille/FG6ATTK.wav",
+			"defend": "bastille/FG6DFND.wav",
+			"killed": "bastille/FG6KILL.wav",
+			"shoot": "bastille/FG6SHOT.wav",
+			"move": "bastille/FG6MOVE.wav",
+			"wince": "bastille/FG6WNCE.wav"
+		},
+		"speed": 7,
+		"abilities": {
+			"canShoot": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"catapult": {
+				"type": "CATAPULT"
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageMax",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageMin",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
+}

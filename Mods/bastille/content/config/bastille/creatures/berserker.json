@@ -1,0 +1,195 @@
+{
+	"boberserker": {
+		"description": "Berserkers strike twice and know no fear. Before attacking, they may fall into a battle frenzy that trades defence for greater attack power.",
+		"name": {
+			"plural": "Berserkers",
+			"singular": "Berserker"
+		},
+		"advMapAmount": {
+			"max": 20,
+			"min": 12
+		},
+		"faction": "bastille-old",
+		"aiValue": 463,
+		"attack": 10,
+		"cost": {
+			"gold": 240
+		},
+		"damage": {
+			"max": 6,
+			"min": 4
+		},
+		"defense": 6,
+		"fightValue": 454,
+		"graphics": {
+			"animation": "bastille/battle/creatures/CFG3U.def",
+			"map": "bastille/map/creatures/AVWC155.def",
+			"iconSmall": "bastille/iconsSmall/creatures/CPrS155B.png",
+			"iconLarge": "bastille/iconsBig/creatures/CPrL155B.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1.25,
+				"attack": 1,
+				"idle": 10
+			}
+		},
+		"growth": 7,
+		"horde": 3,
+		"hitPoints": 25,
+		"level": 3,
+		"sound": {
+			"attack": "bastille/FG3UATTK.wav",
+			"defend": "bastille/FG3UDFND.wav",
+			"killed": "bastille/FG3UKILL.wav",
+			"move": "bastille/FG3UMOVE.wav",
+			"wince": "bastille/FG3UWNCE.wav"
+		},
+		"speed": 8,
+		"abilities": {
+			"fearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"val": 0
+			},
+			"barbarity": {
+				"type": "SPELL_BEFORE_ATTACK",
+				"subtype": "spell.bobarbarity",
+				"val": 10
+			},
+			"extraAttack": {
+				"type": "ADDITIONAL_ATTACK",
+				"val": 1
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageBoth",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "enchanted",
+					"addInfo": {
+						"spell": "frenzy",
+						"massive": false
+					}
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
+}

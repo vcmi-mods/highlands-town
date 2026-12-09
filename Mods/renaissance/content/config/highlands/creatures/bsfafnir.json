@@ -1,0 +1,239 @@
+{
+	"bsfafnir": {
+		"description": "Fafnirs are winged dragons of the mountains. Their breath can strike a second creature behind the target, and lesser spells cannot affect them.",
+		"name": {
+			"plural": "Fafnirs",
+			"singular": "Fafnir"
+		},
+		"advMapAmount": {
+			"max": 10,
+			"min": 4
+		},
+		"faction": "highlands",
+		"aiValue": 6216,
+		"attack": 21,
+		"cost": {
+			"gold": 2400,
+			"mercury": 1
+		},
+		"damage": {
+			"max": 40,
+			"min": 30
+		},
+		"defense": 21,
+		"fightValue": 4952,
+		"graphics": {
+			"animation": "highlands/battle/creatures/CFG7.def",
+			"map": "highlands/map/creatures/AVWC162.def",
+			"iconSmall": "highlands/iconsSmall/creatures/CPrS162B.png",
+			"iconLarge": "highlands/iconsBig/creatures/CPrL162B.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1.5,
+				"attack": 1,
+				"idle": 10
+			}
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"hitPoints": 200,
+		"level": 7,
+		"upgrades": [
+			"demonicfafnir"
+		],
+		"sound": {
+			"attack": "highlands/FG7ATTK.wav",
+			"defend": "highlands/FG7DFND.wav",
+			"killed": "highlands/FG7KILL.wav",
+			"move": "highlands/FG7MOVE.wav",
+			"wince": "highlands/FG7WNCE.wav"
+		},
+		"speed": 9,
+		"abilities": {
+			"canFly": {
+				"type": "FLYING"
+			},
+			"dragon": {
+				"type": "DRAGON_NATURE"
+			},
+			"basicSlayer": {
+				"type": "KING",
+				"val": 0
+			},
+			"fireBreath": {
+				"type": "TWO_HEX_ATTACK_BREATH"
+			},
+			"spellImmunity": {
+				"type": "LEVEL_SPELL_IMMUNITY",
+				"val": 3
+			},
+			"dragonSkeleton": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon"
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageBoth",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "HATE",
+					"subtype": "creature.boneDragon"
+				},
+				"values": [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus": {
+					"type": "HATE",
+					"subtype": "creature.ghostDragon"
+				},
+				"values": [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "INDEPENDENT_MIN",
+					"val": 0
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "RECEPTIVE"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	}
+}

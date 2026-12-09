@@ -1,0 +1,51 @@
+{
+	"ho_craighill": {
+		"class": "bowarlord",
+		"female": false,
+		"texts": {
+			"name": "Craig Hill",
+			"biography": "Craig Hill used to be a fighter in Krewlod. After experienced a long period sojourn, he became increasingly like a barbarian. Although he has already backed home, he cannot find the original feeling as a dwarf.",
+			"specialty": {
+				"description": "Increases Speed of any Gladiators and Flame Gladiators by 1 and their Attack and Defense skills by 5% for every 5 levels (rounded up).",
+				"tooltip": "Creature bonus: Gladiators",
+				"name": "Gladiators"
+			}
+		},
+		"images": {
+			"specialtySmall": "bastille/heroes/craighill/skill32-8.png",
+			"specialtyLarge": "bastille/heroes/craighill/skill8.png",
+			"large": "bastille/heroes/craighill/HPL007DW.png",
+			"small": "bastille/heroes/craighill/HPS007DW.png"
+		},
+		"army": [
+			{
+				"creature": "bodefender",
+				"max": 20,
+				"min": 15
+			},
+			{
+				"creature": "bojaveliner",
+				"max": 8,
+				"min": 5
+			},
+			{
+				"creature": "bobrute",
+				"max": 4,
+				"min": 2
+			}
+		],
+		"skills": [
+			{
+				"level": "basic",
+				"skill": "pathfinding"
+			},
+			{
+				"level": "basic",
+				"skill": "armorer"
+			}
+		],
+		"specialty": {
+			"creature": "bogladiator"
+		}
+	}
+}

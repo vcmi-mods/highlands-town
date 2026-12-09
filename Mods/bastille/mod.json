@@ -1,0 +1,116 @@
+{
+	"name": "Bastille Original (1.11)",
+	"description": "Historical Bastille Original 1.11, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"author": "FF Team, mod : Turbanellos",
+	"contact": "http://forum.vcmi.eu/index.php",
+	"version": "1.11",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"depends": [
+		"newtown-terrains.icelandterrain"
+	],
+	"factions": [
+		"config/bastille/town"
+	],
+	"creatures": [
+		"config/bastille/creatures/defender.json",
+		"config/bastille/creatures/mountainguard.json",
+		"config/bastille/creatures/javeliner.json",
+		"config/bastille/creatures/harpooner.json",
+		"config/bastille/creatures/brute.json",
+		"config/bastille/creatures/berserker.json",
+		"config/bastille/creatures/bsnowbird.json",
+		"config/bastille/creatures/blizzardbird.json",
+		"config/bastille/creatures/gladiator.json",
+		"config/bastille/creatures/flameglad.json",
+		"config/bastille/creatures/mammoth.json",
+		"config/bastille/creatures/mammothlord.json",
+		"config/bastille/creatures/bsfafnir.json",
+		"config/bastille/creatures/demonicfafnir.json",
+		"config/bastille/creatures/bseinherjar.json",
+		"config/bastille/creatures/bcommander.json"
+	],
+	"heroClasses": [
+		"config/bastille/classes/warlord.json",
+		"config/bastille/classes/pyroma.json"
+	],
+	"heroes": [
+		"config/bastille/heroes/A_daive.json",
+		"config/bastille/heroes/B_richmond.json",
+		"config/bastille/heroes/C_harrigan.json",
+		"config/bastille/heroes/D_austin.json",
+		"config/bastille/heroes/E_princehogg.json",
+		"config/bastille/heroes/F_gestalt.json",
+		"config/bastille/heroes/G_aaron.json",
+		"config/bastille/heroes/H_craighill.json",
+		"config/bastille/heroes/I_aidan.json",
+		"config/bastille/heroes/J_barbara.json",
+		"config/bastille/heroes/K_cynthia.json",
+		"config/bastille/heroes/L_astride.json",
+		"config/bastille/heroes/M_mildura.json",
+		"config/bastille/heroes/N_renee.json",
+		"config/bastille/heroes/O_melisa.json",
+		"config/bastille/heroes/P_leslie.json"
+	],
+	"spells": [
+		"config/bastille/NewOldSpells/fireBolt.json",
+		"config/bastille/NewOldSpells/IceFrozen.json",
+		"config/bastille/NewOldSpells/Barbarity.json",
+		"config/bastille/NewOldSpells/fireVulnerability.json",
+		"config/bastille/NewOldSpells/summonBoseinherjars.json"
+	],
+	"objects": [
+		"config/bastille/dwellings.json"
+	],
+	"changelog": {
+		"1.11": [
+			"VCMI 1.8 JSON migration: Updated bonus value types: INDEPENDENT_MAX -> AT_LEAST.",
+			"Migrated Fearless to FEARFUL with AT_MOST 0."
+		],
+		"1.10": [
+			"Update to vcmi-1.5 format"
+		],
+		"1.06": [
+			"Partial scecial buildings support"
+		],
+		"1.03": [
+			"New hero specialty format"
+		],
+		"1.02": [
+			"Added new commander",
+			"Cosmetic fixes"
+		],
+		"1.01": [
+			"Bug fixes"
+		],
+		"1.00": [
+			"Initial release"
+		]
+	},
+	"keepDisabled": true,
+	"conflicts": [
+		"bastille",
+		"bastille-old",
+		"highlands-legacy",
+		"highlands-town.classic",
+		"highlands-town.renaissance",
+		"highlands-town.heritage",
+		"highlands-town.modern"
+	],
+	"scripts": {
+		"core:timed": {
+			"patches": {
+				"append": "bastille/patches/melisaFireShieldCap"
+			}
+		}
+	},
+	"polish": {
+		"name": "Bastille Original (1.11)",
+		"description": "Pierwotna Bastille z lodowym terenem Iceland i Einherjarami. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+		"translations": [
+			"translation/wiki_polish.json"
+		]
+	}
+}

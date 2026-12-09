@@ -1,0 +1,20 @@
+{
+	"highlands-town.modern:bwarlord": {
+		"secondarySkills": {
+			"highlands-town.modern:runesHighlands": 0,
+			"hota.bulwark:runes": 5
+		},
+		"tavern": {
+			"hota.bulwark:bulwark": 6
+		}
+	},
+	"highlands-town.modern:bpyromancer": {
+		"secondarySkills": {
+			"highlands-town.modern:runesHighlands": 0,
+			"hota.bulwark:runes": 5
+		},
+		"tavern": {
+			"hota.bulwark:bulwark": 6
+		}
+	}
+}

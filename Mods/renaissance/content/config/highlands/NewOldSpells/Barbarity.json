@@ -1,0 +1,111 @@
+{
+	"barbarity": {
+		"type": "ability",
+		"name": "Frenzy",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {
+			"castle": 0,
+			"rampart": 0,
+			"conflux": 0
+		},
+		"animation": {
+			"affect": [
+				"C08SPF0"
+			]
+		},
+		"flags": {
+			"positive": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconBook": "highlandSpells/USELESS.png",
+			"iconScroll": "highlandSpells/USELESS2.png",
+			"iconScenarioBonus": "highlandSpells/USELESS3.png",
+			"iconEffect": "highlandSpells/INBAR.png"
+		},
+		"sounds": {
+			"cast": "FRENZY"
+		},
+		"targetType": "LOCATION",
+		"targetCondition": {
+			"anyOf": {
+				"highlands-town.renaissance:creature.bberserker": "absolute"
+			}
+		},
+		"levels": {
+			"base": {
+				"power": 10,
+				"range": "0-16",
+				"description": "",
+				"cost": 0,
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"inFrenzy": {
+								"type": "IN_FRENZY",
+								"val": 150,
+								"duration": "UNTIL_ATTACK"
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"inFrenzy": {
+								"type": "IN_FRENZY",
+								"val": 150,
+								"duration": "UNTIL_ATTACK"
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"inFrenzy": {
+								"type": "IN_FRENZY",
+								"val": 150,
+								"duration": "UNTIL_ATTACK"
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"battleEffects": {
+					"timed": {
+						"type": "core:timed",
+						"bonus": {
+							"inFrenzy": {
+								"type": "IN_FRENZY",
+								"val": 150,
+								"duration": "UNTIL_ATTACK"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

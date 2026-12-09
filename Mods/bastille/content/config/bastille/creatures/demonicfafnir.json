@@ -1,0 +1,246 @@
+{
+	"odemonicfafnir": {
+		"description": "Demonic Fafnirs turn their fiery nature against their foes. Their breath can strike two creatures, and attacks may leave enemies more vulnerable to fire.",
+		"name": {
+			"plural": "Demonic Fafnirs",
+			"singular": "Demonic Fafnir"
+		},
+		"advMapAmount": {
+			"max": 8,
+			"min": 3
+		},
+		"faction": "bastille-old",
+		"aiValue": 9137,
+		"attack": 26,
+		"cost": {
+			"gold": 4000,
+			"mercury": 2
+		},
+		"damage": {
+			"max": 50,
+			"min": 40
+		},
+		"defense": 26,
+		"fightValue": 7053,
+		"graphics": {
+			"animation": "bastille/battle/creatures/CFG7U.def",
+			"map": "bastille/map/creatures/AVWC163.def",
+			"iconSmall": "bastille/iconsSmall/creatures/CPrS163B.png",
+			"iconLarge": "bastille/iconsBig/creatures/CPrL163B.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1.5,
+				"attack": 1,
+				"idle": 10
+			}
+		},
+		"doubleWide": true,
+		"growth": 1,
+		"hitPoints": 275,
+		"level": 7,
+		"sound": {
+			"attack": "bastille/FG7ATTK.wav",
+			"defend": "bastille/FG7DFND.wav",
+			"killed": "bastille/FG7KILL.wav",
+			"move": "bastille/FG7MOVE.wav",
+			"wince": "bastille/FG7WNCE.wav"
+		},
+		"speed": 14,
+		"abilities": {
+			"canFly": {
+				"type": "FLYING"
+			},
+			"dragon": {
+				"type": "DRAGON_NATURE"
+			},
+			"fireBreath": {
+				"type": "TWO_HEX_ATTACK_BREATH"
+			},
+			"basicSlayer": {
+				"type": "KING",
+				"val": 0
+			},
+			"immuneToFire": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "spellSchool.fire",
+				"val": 100
+			},
+			"burningAttack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.bofireVulnerability",
+				"val": 20
+			},
+			"spellImmunity": {
+				"type": "LEVEL_SPELL_IMMUNITY",
+				"val": 3
+			},
+			"dragonSkeleton": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "boneDragon"
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageBoth",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "HATE",
+					"subtype": "creature.boneDragon"
+				},
+				"values": [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus": {
+					"type": "HATE",
+					"subtype": "creature.ghostDragon"
+				},
+				"values": [
+					70,
+					90,
+					110,
+					130,
+					150,
+					170,
+					190,
+					210,
+					230,
+					250
+				]
+			},
+			{
+				"bonus": {
+					"type": "FEARFUL",
+					"valueType": "INDEPENDENT_MIN",
+					"val": 0
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "RECEPTIVE"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	}
+}

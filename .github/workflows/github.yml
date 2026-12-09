@@ -125,11 +125,9 @@ jobs:
             echo "translations_present=false" >> $GITHUB_OUTPUT
           fi
 
-      - name: Refresh translation files
-        if: steps.check.outputs.translations_present == 'true' && github.event_name != 'pull_request'
-        run: |
-          find . -iname english.json -delete
-          python3 .github/merge_dirs.py "$HOME/.cache/vcmi/extracted/translationFull/${MOD_NAME}" .
+      # Highlands has mutually exclusive historical generations.
+      # Preserve all English translation sources until CI supports
+      # exporting translations for every generation separately.
 
       # Generation must finish before the commit and before the dummy-run, so the
       # commit captures every generated file and the dummy-run validates the final state.

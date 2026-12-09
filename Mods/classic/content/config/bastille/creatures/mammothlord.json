@@ -1,0 +1,238 @@
+{
+	"bmammothlord": {
+		"description": "Patriarchs combine ranged attacks with ice magic. Once per battle they can raise Einherjar from a fallen allied stack, and surviving summoned warriors remain after victory.",
+		"name": {
+			"plural": "Patriarches",
+			"singular": "Patriarch"
+		},
+		"advMapAmount": {
+			"max": 10,
+			"min": 5
+		},
+		"faction": "bastille",
+		"aiValue": 2033,
+		"attack": 16,
+		"cost": {
+			"gold": 1300
+		},
+		"damage": {
+			"max": 20,
+			"min": 16
+		},
+		"defense": 18,
+		"fightValue": 1756,
+		"graphics": {
+			"animation": "bastille/battle/creatures/CFG6U.def",
+			"map": "bastille/map/creatures/AVWC161.def",
+			"iconSmall": "bastille/iconsSmall/creatures/CPrS161B.png",
+			"iconLarge": "bastille/iconsBig/creatures/CPrL161B.png",
+			"timeBetweenFidgets": 1,
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10.5
+			},
+			"missile": {
+				"projectile": "CPRZEAX.DEF",
+				"attackClimaxFrame": 16,
+				"offset": {
+					"upperX": 38,
+					"upperY": -65,
+					"middleX": 36,
+					"middleY": -59,
+					"lowerX": 21,
+					"lowerY": -50
+				},
+				"frameAngles": [
+					90,
+					72,
+					45,
+					27,
+					0,
+					-27,
+					-45,
+					-72,
+					-90,
+					0,
+					0,
+					0
+				]
+			}
+		},
+		"doubleWide": true,
+		"growth": 2,
+		"hitPoints": 90,
+		"level": 6,
+		"shots": 12,
+		"sound": {
+			"attack": "bastille/FG6UATTK.wav",
+			"defend": "bastille/FG6UDFND.wav",
+			"killed": "bastille/FG6UKILL.wav",
+			"shoot": "bastille/FG6USHOT.wav",
+			"move": "bastille/FG6UMOVE.wav",
+			"wince": "bastille/FG6UWNCE.wav"
+		},
+		"speed": 8,
+		"abilities": {
+			"canShoot": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"frozenAttack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "spell.iceFrozen",
+				"val": 20,
+				"addInfo": [
+					0,
+					2
+				]
+			},
+			"resurrects": {
+				"type": "SPELLCASTER",
+				"subtype": "spell.summonEinherjar",
+				"val": 0
+			},
+			"summons50HP": {
+				"type": "SPECIFIC_SPELL_POWER",
+				"subtype": "spell.summonEinherjar",
+				"val": 50
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"fireball": {
+				"type": "SPELL_LIKE_ATTACK",
+				"subtype": "spell.iceBolt"
+			}
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"subtype": "attack",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "defence",
+					"type": "PRIMARY_SKILL"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageMax",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"subtype": "creatureDamageMin",
+					"type": "CREATURE_DAMAGE"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"valueType": "PERCENT_TO_BASE",
+					"type": "STACK_HEALTH"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE"
+				},
+				"values": [
+					2,
+					4,
+					6,
+					8,
+					10,
+					12,
+					14,
+					16,
+					18,
+					20
+				]
+			}
+		]
+	}
+}

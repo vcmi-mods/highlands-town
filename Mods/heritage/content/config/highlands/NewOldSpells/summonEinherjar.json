@@ -1,47 +1,47 @@
 {
-	"summonEinherjar": {
-		"type": "ability",
-		"targetType": "CREATURE",
-		"name": "Summon Einherjars",
-		"school": {},
-		"level": 2,
-		"power": 50,
-		"defaultGainChance": 0,
-		"gainChance": {},
-		"animation": {},
-		"sounds": {
-			"cast": "RESURECT"
+	"summonEinherjar" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Summon Einherjars",
+		"school" : {},
+		"level" : 2,
+		"power" : 50,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {
+			"cast" : "RESURECT"
 		},
-		"levels": {
-			"base": {
-				"description": "",
-				"power": 40,
-				"cost": 1,
-				"range": "0",
-				"battleEffects": {
-					"demonSummon": {
-						"id": "highlands-town.heritage:bseinherjar",
-						"permanent": true,
-						"type": "core:demonSummon"
+		"levels" : {
+			"base" : {
+				"description" : "",
+				"power" : 40,
+				"cost" : 1,
+				"range" : "0",
+				"battleEffects" : {
+					"demonSummon" : {
+						"id" : "highlands-town.heritage:bseinherjar",
+						"permanent" : true,
+						"type" : "core:demonSummon"
 					}
 				}
 			},
-			"none": {},
-			"basic": {},
-			"advanced": {},
-			"expert": {}
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
 		},
-		"flags": {
-			"rising": true,
-			"positive": true
+		"flags" : {
+			"rising" : true,
+			"positive" : true
 		},
-		"targetCondition": {
-			"noneOf": {
-				"bonus.NON_LIVING": "absolute",
-				"bonus.SIEGE_WEAPON": "absolute",
-				"bonus.UNDEAD": "absolute",
-				"bonus.GARGOYLE": "absolute",
-				"bonus.MECHANICAL": "absolute"
+		"targetCondition" : {
+			"noneOf" : {
+				"bonus.NON_LIVING" : "absolute",
+				"bonus.SIEGE_WEAPON" : "absolute",
+				"bonus.UNDEAD" : "absolute",
+				"bonus.GARGOYLE" : "absolute",
+				"bonus.MECHANICAL" : "absolute"
 			}
 		}
 	}

@@ -1,49 +1,49 @@
 {
-	"bomammothlord": {
-		"description": "Mammoth Lords wield ice magic and besiege fortifications. Once per battle they can summon Einherjar from a fallen allied stack; surviving summons remain in the army after victory.",
-		"name": {
-			"plural": "Mammoth Lords",
-			"singular": "Mammoth Lord"
+	"bomammothlord" : {
+		"description" : "Mammoth Lords wield ice magic and besiege fortifications. Once per battle they can summon Einherjar from a fallen allied stack; surviving summons remain in the army after victory.",
+		"name" : {
+			"plural" : "Mammoth Lords",
+			"singular" : "Mammoth Lord"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"faction": "bastille-old",
-		"aiValue": 2033,
-		"attack": 16,
-		"cost": {
-			"gold": 1300
+		"faction" : "bastille-old",
+		"aiValue" : 2033,
+		"attack" : 16,
+		"cost" : {
+			"gold" : 1300
 		},
-		"damage": {
-			"max": 20,
-			"min": 16
+		"damage" : {
+			"max" : 20,
+			"min" : 16
 		},
-		"defense": 18,
-		"fightValue": 1756,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG6U.def",
-			"map": "bastille/map/creatures/AVWC161.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS161B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL161B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 18,
+		"fightValue" : 1756,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG6U.def",
+			"map" : "bastille/map/creatures/AVWC161.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS161B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL161B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "PCYCLBX.DEF",
-				"attackClimaxFrame": 16,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"missile" : {
+				"projectile" : "PCYCLBX.DEF",
+				"attackClimaxFrame" : 16,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -59,61 +59,61 @@
 				]
 			}
 		},
-		"doubleWide": true,
-		"growth": 2,
-		"hitPoints": 90,
-		"level": 6,
-		"shots": 12,
-		"sound": {
-			"attack": "bastille/FG6UATTK.wav",
-			"defend": "bastille/FG6UDFND.wav",
-			"killed": "bastille/FG6UKILL.wav",
-			"shoot": "bastille/FG6USHOT.wav",
-			"move": "bastille/FG6UMOVE.wav",
-			"wince": "bastille/FG6UWNCE.wav"
+		"doubleWide" : true,
+		"growth" : 2,
+		"hitPoints" : 90,
+		"level" : 6,
+		"shots" : 12,
+		"sound" : {
+			"attack" : "bastille/FG6UATTK.wav",
+			"defend" : "bastille/FG6UDFND.wav",
+			"killed" : "bastille/FG6UKILL.wav",
+			"shoot" : "bastille/FG6USHOT.wav",
+			"move" : "bastille/FG6UMOVE.wav",
+			"wince" : "bastille/FG6UWNCE.wav"
 		},
-		"speed": 8,
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"speed" : 8,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"frozenAttack": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "spell.boiceFrozen",
-				"val": 20
+			"frozenAttack" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.boiceFrozen",
+				"val" : 20
 			},
-			"summons50HP": {
-				"type": "SPECIFIC_SPELL_POWER",
-				"subtype": "spell.summonboseinherjars",
-				"val": 50
+			"summons50HP" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "spell.summonboseinherjars",
+				"val" : 50
 			},
-			"resurrects": {
-				"type": "SPELLCASTER",
-				"subtype": "spell.summonboseinherjars",
-				"val": 0
+			"resurrects" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.summonboseinherjars",
+				"val" : 0
 			},
-			"castsAmount": {
-				"type": "CASTS",
-				"val": 1
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
 			},
-			"fireball": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "spell.iceBolt"
+			"fireball" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "spell.iceBolt"
 			},
-			"catapult": {
-				"type": "CATAPULT"
+			"catapult" : {
+				"type" : "CATAPULT"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -127,11 +127,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -145,11 +145,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -163,11 +163,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -181,10 +181,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -198,11 +198,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -216,10 +216,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

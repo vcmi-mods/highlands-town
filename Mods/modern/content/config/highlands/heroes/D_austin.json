@@ -1,49 +1,49 @@
 {
-	"d_austin": {
-		"class": "bwarlord",
-		"female": false,
-		"texts": {
-			"name": "Austin",
-			"biography": "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
-			"specialty": {
-				"description": "Increases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded down).",
-				"tooltip": "Creature bonus: Ballista",
-				"name": "Ballista"
+	"d_austin" : {
+		"class" : "bwarlord",
+		"female" : false,
+		"texts" : {
+			"name" : "Austin",
+			"biography" : "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
+			"specialty" : {
+				"description" : "Increases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded down).",
+				"tooltip" : "Creature bonus: Ballista",
+				"name" : "Ballista"
 			}
 		},
-		"images": {
-			"specialtySmall": "highlands/heroes/austin/skill32-4",
-			"specialtyLarge": "highlands/heroes/austin/skill4",
-			"large": "highlands/heroes/austin/HPL003DW",
-			"small": "highlands/heroes/austin/HPS003DW"
+		"images" : {
+			"specialtySmall" : "highlands/heroes/austin/skill32-4",
+			"specialtyLarge" : "highlands/heroes/austin/skill4",
+			"large" : "highlands/heroes/austin/HPL003DW",
+			"small" : "highlands/heroes/austin/HPS003DW"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "bdefender",
-				"max": 30,
-				"min": 20
+				"creature" : "bdefender",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "ballista",
-				"max": 1,
-				"min": 1
+				"creature" : "ballista",
+				"max" : 1,
+				"min" : 1
 			},
 			{
-				"creature": "bbrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bbrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "artillery"
+				"level" : "advanced",
+				"skill" : "artillery"
 			}
 		],
-		"specialty": {
-			"creature": "ballista",
-			"creatureLevel": 4,
-			"stepSize": 5
+		"specialty" : {
+			"creature" : "ballista",
+			"creatureLevel" : 4,
+			"stepSize" : 5
 		}
 	}
 }

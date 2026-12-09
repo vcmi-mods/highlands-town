@@ -1,11 +1,11 @@
 {
-	"name": "Highlands Modern",
-	"description": "New town made by Ben Yan. New townscreen. Restored for VCMI 1.8. Standalone Runes; optional automatic Bulwark compatibility. Default generation. Selecting another generation disables this one.",
-	"author": "FF Team, mod : Ben Yan",
-	"contact": "http://forum.vcmi.eu/index.php",
-	"version": "3.04.1",
-	"modType": "Town",
-	"conflicts": [
+	"name" : "Highlands Modern",
+	"description" : "New town made by Ben Yan. New townscreen. Restored for VCMI 1.8. Standalone Runes; optional automatic Bulwark compatibility. Default generation. Selecting another generation disables this one.",
+	"author" : "FF Team, mod : Ben Yan",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "3.04.1",
+	"modType" : "Town",
+	"conflicts" : [
 		"bastille",
 		"bastille-old",
 		"highlands-legacy",
@@ -14,165 +14,165 @@
 		"highlands-town.renaissance",
 		"highlands-town.heritage"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"changelog": {
-		"3.04.1": [
+	"changelog" : {
+		"3.04.1" : [
 			"VCMI 1.8 compatibility and standalone Highlands Runes with automatic Bulwark integration.",
 			"Repair dwelling masks, spell triggers, creature experience, hero specialties and dragon skeleton conversion.",
 			"Lossless BMP to PNG conversion; preserve all historical translations.",
 			"Add localized descriptions for all active creatures in the in-game Wiki."
 		],
-		"3.04": [
+		"3.04" : [
 			"Fixes for console errors"
 		],
-		"3.03": [
+		"3.03" : [
 			"Update Amazon and Valkyrie"
 		],
-		"3.02": [
+		"3.02" : [
 			"Update new appearance of mage guild"
 		],
-		"3.01": [
+		"3.01" : [
 			"Fix for game balance heroes"
 		],
-		"3.00": [
+		"3.00" : [
 			"Update the two screen and relate to HotA Bulwark"
 		],
-		"2.27": [
+		"2.27" : [
 			"Fixed townscreen palette"
 		],
-		"2.26": [
+		"2.26" : [
 			"Converted BMPs to PNGs"
 		],
-		"2.25": [
+		"2.25" : [
 			"Added Czech translation by George King"
 		],
-		"2.24": [
+		"2.24" : [
 			"Added flagport frames (Kingdom Overwiev window)"
 		],
-		"2.23": [
+		"2.23" : [
 			"Another update to vcmi-1.7 format",
 			"missing creature ability icons added"
 		],
-		"2.22": [
+		"2.22" : [
 			"Update to vcmi-1.7 format"
 		],
-		"2.21": [
+		"2.21" : [
 			"kdmcser fix."
 		],
-		"2.20": [
+		"2.20" : [
 			"Fixed and upgraded by Ben Yan, with Magma Dragon and new town screen."
 		],
-		"2.10": [
+		"2.10" : [
 			"Fixed Polish translation integrity with original game version by Yoshiro."
 		],
-		"2.09": [
+		"2.09" : [
 			"Updated polish translation"
 		],
-		"2.08": [
+		"2.08" : [
 			"Polish translation by FallainBlack"
 		],
-		"2.07": [
+		"2.07" : [
 			"Update to vcmi-1.6 format"
 		],
-		"2.06": [
+		"2.06" : [
 			"Updated russian translation"
 		],
-		"2.05": [
+		"2.05" : [
 			"Russian translation by Anton Sergeew"
 		],
-		"2.04": [
+		"2.04" : [
 			"Fix shadow issues on the long house by Fabrice-TIERCELIN"
 		],
-		"2.03": [
+		"2.03" : [
 			"New town theme by Fabrice-TIERCELIN and AI Udio"
 		],
-		"2.02": [
+		"2.02" : [
 			"Fixed the creatures' stackExp, the commander and other bugs"
 		],
-		"2.01": [
+		"2.01" : [
 			"Update to vcmi-1.4 version"
 		],
-		"2.00": [
+		"2.00" : [
 			"Update to 2.00 version"
 		],
-		"1.10": [
+		"1.10" : [
 			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
 		],
-		"1.09": [
+		"1.09" : [
 			"Update to vcmi-1.3"
 		],
-		"1.08": [
+		"1.08" : [
 			"New DAEMON_SUMMONING format",
 			"Arrow towers icons"
 		],
-		"1.07": [
+		"1.07" : [
 			"Partial grail building support"
 		],
-		"1.06": [
+		"1.06" : [
 			"Partial special buildings support"
 		],
-		"1.05": [
+		"1.05" : [
 			"new interface and new abilities, new lvl 6 creatures!"
 		],
-		"1.02": [
+		"1.02" : [
 			"Added new commander",
 			"Cosmetic fixes"
 		],
-		"1.01": [
+		"1.01" : [
 			"Bug fixes"
 		],
-		"1.00": [
+		"1.00" : [
 			"Initial release"
 		]
 	},
-	"german": {
-		"name": "Hochland Modern",
-		"description": "Hochland Stadt",
-		"translations": [
+	"german" : {
+		"name" : "Hochland Modern",
+		"description" : "Hochland Stadt",
+		"translations" : [
 			"translation/german.json"
 		]
 	},
-	"chinese": {
-		"name": "堡垒 Modern",
-		"description": "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
-		"translations": [
+	"chinese" : {
+		"name" : "堡垒 Modern",
+		"description" : "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
+		"translations" : [
 			"translation/chinese.json"
 		]
 	},
-	"czech": {
-		"name": "Vrchovina Modern",
-		"description": "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle a magii run. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu, runová kouzla a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a mocnou runovou magii.",
-		"translations": [
+	"czech" : {
+		"name" : "Vrchovina Modern",
+		"description" : "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle a magii run. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu, runová kouzla a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a mocnou runovou magii.",
+		"translations" : [
 			"translation/czech.json"
 		]
 	},
-	"french": {
-		"name": "Plateau Modern",
-		"description": "La ville des hauts plateaux",
-		"translations": [
+	"french" : {
+		"name" : "Plateau Modern",
+		"description" : "La ville des hauts plateaux",
+		"translations" : [
 			"translation/french.json"
 		]
 	},
-	"russian": {
-		"name": "Высокогорье Modern",
-		"description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
-		"translations": [
+	"russian" : {
+		"name" : "Высокогорье Modern",
+		"description" : "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
+		"translations" : [
 			"translation/russian.json"
 		]
 	},
-	"polish": {
-		"name": "Warownia Modern",
-		"description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Wersja dla VCMI 1.8. Działa bez Bulwark; przy aktywnym Bulwark automatycznie włącza zgodność run. Wariant domyślny. Wybór innej generacji wyłącza Modern.",
-		"translations": [
+	"polish" : {
+		"name" : "Warownia Modern",
+		"description" : "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Wersja dla VCMI 1.8. Działa bez Bulwark; przy aktywnym Bulwark automatycznie włącza zgodność run. Wariant domyślny. Wybór innej generacji wyłącza Modern.",
+		"translations" : [
 			"translation/polish.json"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/highlands/town"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/highlands/creatures/defender.json",
 		"config/highlands/creatures/mountainguard.json",
 		"config/highlands/creatures/javeliner.json",
@@ -192,11 +192,11 @@
 		"config/highlands/creatures/bcommander.json",
 		"config/highlands/dwarftank/tank.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/highlands/classes/warlord.json",
 		"config/highlands/classes/pyroma.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/highlands/heroes/A_daive.json",
 		"config/highlands/heroes/B_richmond.json",
 		"config/highlands/heroes/C_harrigan.json",
@@ -214,11 +214,11 @@
 		"config/highlands/heroes/O_melisa.json",
 		"config/highlands/heroes/P_leslie.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/highlands/dwarftank/tankArt.json",
 		"config/highlands/artifacts/runeArtifacts.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/highlands/NewOldSpells/liquidFlame.json",
 		"config/highlands/NewOldSpells/fireBolt.json",
 		"config/highlands/NewOldSpells/Barbarity.json",
@@ -226,27 +226,27 @@
 		"config/highlands/NewOldSpells/runeSpell.json",
 		"config/highlands/NewOldSpells/runeExtra.json"
 	],
-	"spellSchools": {
-		"runeHighlands": {
-			"name": "Runes",
-			"schoolBookmark": "highlands/bookmarks/runeBookmark.def",
-			"schoolBorders": "highlands/bookmarks/runeSchoolFrames.json",
-			"schoolHeader": "highlands/bookmarks/runeHeader.png"
+	"spellSchools" : {
+		"runeHighlands" : {
+			"name" : "Runes",
+			"schoolBookmark" : "highlands/bookmarks/runeBookmark.def",
+			"schoolBorders" : "highlands/bookmarks/runeSchoolFrames.json",
+			"schoolHeader" : "highlands/bookmarks/runeHeader.png"
 		}
 	},
-	"skills": [
+	"skills" : [
 		"config/highlands/dwarftank/artillery.json",
 		"config/highlands/runes.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/highlands/dwellings.json"
 	],
-	"scripts": {
-		"core:timed": {
-			"patches": {
-				"append": "highlands/patches/melisaFireShieldCap"
+	"scripts" : {
+		"core:timed" : {
+			"patches" : {
+				"append" : "highlands/patches/melisaFireShieldCap"
 			}
 		}
 	},
-	"keepDisabled": false
+	"keepDisabled" : false
 }

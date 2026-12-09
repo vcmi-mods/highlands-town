@@ -1,6 +1,6 @@
 {
 	"bdefender" : {
-		"description": "Defenders hold the mountain passes with shield and steel. Their place is in the front line, protecting the troops behind them.",
+		"description" : "Defenders hold the mountain passes with shield and steel. Their place is in the front line, protecting the troops behind them.",
 		"name" : {
 			"plural" : "Defenders",
 			"singular" : "Defender"

@@ -1,6 +1,6 @@
 {
 	"bcommander" : {
-		"description": "Runemages serve as commanders trained in magic. Their spell protection and ability to remove an obstacle help the army find a way through a contested battlefield.",
+		"description" : "Runemages serve as commanders trained in magic. Their spell protection and ability to remove an obstacle help the army find a way through a contested battlefield.",
 		"name" : {
 			"plural" : "Runemages",
 			"singular" : "Runemage"

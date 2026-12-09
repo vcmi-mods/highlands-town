@@ -1,6 +1,6 @@
 {
 	"bharpooner" : {
-		"description": "Harpooners are veteran throwers equipped for the hardships of the highlands. Their heavy missiles and close-combat training make them versatile ranged troops.",
+		"description" : "Harpooners are veteran throwers equipped for the hardships of the highlands. Their heavy missiles and close-combat training make them versatile ranged troops.",
 		"name" : {
 			"plural" : "Harpooners",
 			"singular" : "Harpooner"

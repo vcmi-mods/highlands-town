@@ -1,11 +1,11 @@
 {
-	"name": "Highlands Renaissance (2.10)",
-	"description": "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation.",
-	"author": "FF Team, mod : Turbanellos",
-	"contact": "http://forum.vcmi.eu/index.php",
-	"version": "2.10",
-	"modType": "Town",
-	"conflicts": [
+	"name" : "Highlands Renaissance (2.10)",
+	"description" : "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"author" : "FF Team, mod : Turbanellos",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "2.10",
+	"modType" : "Town",
+	"conflicts" : [
 		"bastille",
 		"bastille-old",
 		"highlands-legacy",
@@ -14,105 +14,105 @@
 		"highlands-town.heritage",
 		"highlands-town.modern"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"changelog": {
-		"2.10": [
+	"changelog" : {
+		"2.10" : [
 			"Fixed Polish translation integrity with original game version by Yoshiro."
 		],
-		"2.09": [
+		"2.09" : [
 			"Updated polish translation"
 		],
-		"2.08": [
+		"2.08" : [
 			"Polish translation by FallainBlack"
 		],
-		"2.07": [
+		"2.07" : [
 			"Update to vcmi-1.6 format"
 		],
-		"2.06": [
+		"2.06" : [
 			"Updated russian translation"
 		],
-		"2.05": [
+		"2.05" : [
 			"Russian translation by Anton Sergeew"
 		],
-		"2.04": [
+		"2.04" : [
 			"Fix shadow issues on the long house by Fabrice-TIERCELIN"
 		],
-		"2.03": [
+		"2.03" : [
 			"New town theme by Fabrice-TIERCELIN and AI Udio"
 		],
-		"2.02": [
+		"2.02" : [
 			"Fixed the creatures' stackExp, the commander and other bugs"
 		],
-		"2.01": [
+		"2.01" : [
 			"Update to vcmi-1.4 version"
 		],
-		"2.00": [
+		"2.00" : [
 			"Update to 2.00 version"
 		],
-		"1.10": [
+		"1.10" : [
 			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
 		],
-		"1.09": [
+		"1.09" : [
 			"Update to vcmi-1.3"
 		],
-		"1.08": [
+		"1.08" : [
 			"New DAEMON_SUMMONING format",
 			"Arrow towers icons"
 		],
-		"1.07": [
+		"1.07" : [
 			"Partial grail building support"
 		],
-		"1.06": [
+		"1.06" : [
 			"Partial special buildings support"
 		],
-		"1.05": [
+		"1.05" : [
 			"new interface and new abilities, new lvl 6 creatures!"
 		],
-		"1.02": [
+		"1.02" : [
 			"Added new commander",
 			"Cosmetic fixes"
 		],
-		"1.01": [
+		"1.01" : [
 			"Bug fixes"
 		],
-		"1.00": [
+		"1.00" : [
 			"Initial release"
 		]
 	},
-	"german": {
-		"name": "Hochland Renaissance (2.10)",
-		"description": "Hochland Stadt",
-		"translations": [
+	"german" : {
+		"name" : "Hochland Renaissance (2.10)",
+		"description" : "Hochland Stadt",
+		"translations" : [
 			"translation/highlands/german.json"
 		]
 	},
-	"chinese": {
-		"name": "堡垒 Renaissance (2.10)",
-		"description": "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
-		"translations": [
+	"chinese" : {
+		"name" : "堡垒 Renaissance (2.10)",
+		"description" : "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
+		"translations" : [
 			"translation/highlands/chinese.json"
 		]
 	},
-	"russian": {
-		"name": "Высокогорье Renaissance (2.10)",
-		"description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
-		"translations": [
+	"russian" : {
+		"name" : "Высокогорье Renaissance (2.10)",
+		"description" : "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
+		"translations" : [
 			"translation/highlands/russian.json"
 		]
 	},
-	"polish": {
-		"name": "Warownia Renaissance (2.10)",
-		"description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Historyczny wybór jednej z dwóch linii jednostek poziomu 7: Fafnirów lub Amazonek. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
-		"translations": [
+	"polish" : {
+		"name" : "Warownia Renaissance (2.10)",
+		"description" : "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Historyczny wybór jednej z dwóch linii jednostek poziomu 7: Fafnirów lub Amazonek. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+		"translations" : [
 			"translation/highlands/polish.json"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/highlands/town"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/highlands/creatures/defender.json",
 		"config/highlands/creatures/mountainguard.json",
 		"config/highlands/creatures/javeliner.json",
@@ -132,11 +132,11 @@
 		"config/highlands/creatures/bcommander.json",
 		"config/highlands/dwarftank/tank.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/highlands/classes/warlord.json",
 		"config/highlands/classes/pyroma.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/highlands/heroes/A_daive.json",
 		"config/highlands/heroes/B_richmond.json",
 		"config/highlands/heroes/C_harrigan.json",
@@ -154,22 +154,22 @@
 		"config/highlands/heroes/O_melisa.json",
 		"config/highlands/heroes/P_leslie.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/highlands/dwarftank/tankArt.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/highlands/NewOldSpells/nImmolation.json",
 		"config/highlands/NewOldSpells/Barbarity.json",
 		"config/highlands/NewOldSpells/fireVulnerability.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/highlands/dwellings.json"
 	],
-	"keepDisabled": true,
-	"scripts": {
-		"core:timed": {
-			"patches": {
-				"append": "highlands/patches/melisaFireShieldCap"
+	"keepDisabled" : true,
+	"scripts" : {
+		"core:timed" : {
+			"patches" : {
+				"append" : "highlands/patches/melisaFireShieldCap"
 			}
 		}
 	}

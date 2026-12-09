@@ -1,55 +1,55 @@
 {
-	"n_renee": {
-		"class": "bpyromancer",
-		"female": true,
-		"texts": {
-			"name": "Renee",
-			"biography": "Renee doesn't like the lifestyle of dwarves, but she has to choose Vori as her refuge. Someone indicated she is a betrayed necromancer. Almost everyone know the truth of her even though she never admits her history. ",
-			"specialty": {
-				"description": "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill percentage.",
-				"tooltip": "Skill bonus: Mysticism",
-				"name": "Mysticism"
+	"n_renee" : {
+		"class" : "bpyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Renee",
+			"biography" : "Renee doesn't like the lifestyle of dwarves, but she has to choose Vori as her refuge. Someone indicated she is a betrayed necromancer. Almost everyone know the truth of her even though she never admits her history. ",
+			"specialty" : {
+				"description" : "{Mysticism}\r\n\r\nReceives a 5% per level bonus to Mysticism skill percentage.",
+				"tooltip" : "Skill bonus: Mysticism",
+				"name" : "Mysticism"
 			}
 		},
-		"images": {
-			"specialtySmall": "highlands/heroes/renee/skill32-14.png",
-			"specialtyLarge": "highlands/heroes/renee/skill14.png",
-			"large": "highlands/heroes/renee/HPL005PY.png",
-			"small": "highlands/heroes/renee/HPS005PY.png"
+		"images" : {
+			"specialtySmall" : "highlands/heroes/renee/skill32-14.png",
+			"specialtyLarge" : "highlands/heroes/renee/skill14.png",
+			"large" : "highlands/heroes/renee/HPL005PY.png",
+			"small" : "highlands/heroes/renee/HPS005PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"visions"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bdefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bdefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bjaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bjaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bbrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bbrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "mysticism"
+				"level" : "basic",
+				"skill" : "mysticism"
 			}
 		],
-		"specialty": {
-			"secondary": "mysticism",
-			"stepSize": 5
+		"specialty" : {
+			"secondary" : "mysticism",
+			"stepSize" : 5
 		}
 	}
 }

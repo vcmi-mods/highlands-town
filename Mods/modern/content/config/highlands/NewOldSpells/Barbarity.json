@@ -1,137 +1,137 @@
 {
-	"barbarity": {
-		"type": "ability",
-		"name": "Barbarity",
-		"school": {
-			"air": false,
-			"earth": true,
-			"fire": false,
-			"water": false
+	"barbarity" : {
+		"type" : "ability",
+		"name" : "Barbarity",
+		"school" : {
+			"air" : false,
+			"earth" : true,
+			"fire" : false,
+			"water" : false
 		},
-		"level": 5,
-		"power": 10,
-		"defaultGainChance": 0,
-		"canCastOnSelf": true,
-		"canCastWithoutSkip": true,
-		"canCastOnlyOnSelf": true,
-		"gainChance": {
-			"castle": 0,
-			"rampart": 0,
-			"conflux": 0
+		"level" : 5,
+		"power" : 10,
+		"defaultGainChance" : 0,
+		"canCastOnSelf" : true,
+		"canCastWithoutSkip" : true,
+		"canCastOnlyOnSelf" : true,
+		"gainChance" : {
+			"castle" : 0,
+			"rampart" : 0,
+			"conflux" : 0
 		},
-		"animation": {
-			"affect": [
+		"animation" : {
+			"affect" : [
 				"C08SPF0"
 			]
 		},
-		"flags": {
-			"positive": true,
-			"indifferent": true
+		"flags" : {
+			"positive" : true,
+			"indifferent" : true
 		},
-		"graphics": {
-			"iconBook": "highlandSpells/USELESS",
-			"iconScroll": "highlandSpells/USELESS2",
-			"iconScenarioBonus": "highlandSpells/USELESS3",
-			"iconEffect": "highlandSpells/INBAR"
+		"graphics" : {
+			"iconBook" : "highlandSpells/USELESS",
+			"iconScroll" : "highlandSpells/USELESS2",
+			"iconScenarioBonus" : "highlandSpells/USELESS3",
+			"iconEffect" : "highlandSpells/INBAR"
 		},
-		"sounds": {
-			"cast": "FRENZY"
+		"sounds" : {
+			"cast" : "FRENZY"
 		},
-		"targetType": "LOCATION",
-		"targetCondition": {
-			"anyOf": {
-				"creature.bberserker": "absolute"
+		"targetType" : "LOCATION",
+		"targetCondition" : {
+			"anyOf" : {
+				"creature.bberserker" : "absolute"
 			}
 		},
-		"levels": {
-			"base": {
-				"power": 10,
-				"range": "0",
-				"description": "",
-				"cost": 0,
-				"targetModifier": {
-					"smart": true
+		"levels" : {
+			"base" : {
+				"power" : 10,
+				"range" : "0",
+				"description" : "",
+				"cost" : 0,
+				"targetModifier" : {
+					"smart" : true
 				}
 			},
-			"none": {
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"attacksNearestCreature": {
-								"type": "ATTACKS_NEAREST_CREATURE",
-								"duration": "N_TURNS",
-								"turns": 1,
-								"val": 10
+			"none" : {
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attacksNearestCreature" : {
+								"type" : "ATTACKS_NEAREST_CREATURE",
+								"duration" : "N_TURNS",
+								"turns" : 1,
+								"val" : 10
 							},
-							"inFrenzy": {
-								"type": "IN_FRENZY",
-								"val": 150,
-								"duration": "N_TURNS",
-								"turns": 1
+							"inFrenzy" : {
+								"type" : "IN_FRENZY",
+								"val" : 150,
+								"duration" : "N_TURNS",
+								"turns" : 1
 							}
 						}
 					}
 				}
 			},
-			"basic": {
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"attacksNearestCreature": {
-								"type": "ATTACKS_NEAREST_CREATURE",
-								"duration": "N_TURNS",
-								"turns": 1,
-								"val": 10
+			"basic" : {
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attacksNearestCreature" : {
+								"type" : "ATTACKS_NEAREST_CREATURE",
+								"duration" : "N_TURNS",
+								"turns" : 1,
+								"val" : 10
 							},
-							"inFrenzy": {
-								"type": "IN_FRENZY",
-								"val": 150,
-								"duration": "N_TURNS",
-								"turns": 1
+							"inFrenzy" : {
+								"type" : "IN_FRENZY",
+								"val" : 150,
+								"duration" : "N_TURNS",
+								"turns" : 1
 							}
 						}
 					}
 				}
 			},
-			"advanced": {
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"attacksNearestCreature": {
-								"type": "ATTACKS_NEAREST_CREATURE",
-								"duration": "N_TURNS",
-								"turns": 1,
-								"val": 10
+			"advanced" : {
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attacksNearestCreature" : {
+								"type" : "ATTACKS_NEAREST_CREATURE",
+								"duration" : "N_TURNS",
+								"turns" : 1,
+								"val" : 10
 							},
-							"inFrenzy": {
-								"type": "IN_FRENZY",
-								"val": 150,
-								"duration": "N_TURNS",
-								"turns": 1
+							"inFrenzy" : {
+								"type" : "IN_FRENZY",
+								"val" : 150,
+								"duration" : "N_TURNS",
+								"turns" : 1
 							}
 						}
 					}
 				}
 			},
-			"expert": {
-				"battleEffects": {
-					"timed": {
-						"type": "core:timed",
-						"bonus": {
-							"attacksNearestCreature": {
-								"type": "ATTACKS_NEAREST_CREATURE",
-								"duration": "N_TURNS",
-								"turns": 1,
-								"val": 10
+			"expert" : {
+				"battleEffects" : {
+					"timed" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"attacksNearestCreature" : {
+								"type" : "ATTACKS_NEAREST_CREATURE",
+								"duration" : "N_TURNS",
+								"turns" : 1,
+								"val" : 10
 							},
-							"inFrenzy": {
-								"type": "IN_FRENZY",
-								"val": 150,
-								"duration": "N_TURNS",
-								"turns": 1
+							"inFrenzy" : {
+								"type" : "IN_FRENZY",
+								"val" : 150,
+								"duration" : "N_TURNS",
+								"turns" : 1
 							}
 						}
 					}

@@ -1,49 +1,49 @@
 {
-	"bmammoth": {
-		"description": "Thanes are elite warriors who cross the battlefield by teleportation. Their mastery of fire protects them from spells of that school.",
-		"name": {
-			"plural": "Thanes",
-			"singular": "Thane"
+	"bmammoth" : {
+		"description" : "Thanes are elite warriors who cross the battlefield by teleportation. Their mastery of fire protects them from spells of that school.",
+		"name" : {
+			"plural" : "Thanes",
+			"singular" : "Thane"
 		},
-		"advMapAmount": {
-			"max": 12,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 5
 		},
-		"faction": "highlands",
-		"aiValue": 1974,
-		"attack": 15,
-		"cost": {
-			"gold": 1000
+		"faction" : "highlands",
+		"aiValue" : 1974,
+		"attack" : 15,
+		"cost" : {
+			"gold" : 1000
 		},
-		"damage": {
-			"max": 20,
-			"min": 16
+		"damage" : {
+			"max" : 20,
+			"min" : 16
 		},
-		"defense": 16,
-		"fightValue": 1704,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG6.def",
-			"map": "highlands/map/creatures/AVWC160.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS160B.png",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL160B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 16,
+		"fightValue" : 1704,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG6.def",
+			"map" : "highlands/map/creatures/AVWC160.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS160B.png",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL160B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "CPRGOGX.DEF",
-				"attackClimaxFrame": 16,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"missile" : {
+				"projectile" : "CPRGOGX.DEF",
+				"attackClimaxFrame" : 16,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -59,40 +59,40 @@
 				]
 			}
 		},
-		"growth": 2,
-		"hitPoints": 90,
-		"level": 6,
-		"upgrades": [
+		"growth" : 2,
+		"hitPoints" : 90,
+		"level" : 6,
+		"upgrades" : [
 			"bmammothlord"
 		],
-		"sound": {
-			"attack": "GOGGATTK.wav",
-			"defend": "highlands/FG6DFND.wav",
-			"killed": "highlands/FG6KILL.wav",
-			"shoot": "highlands/FG6SHOT.wav",
-			"move": "highlands/FG6MOVE.wav",
-			"startMoving": "FELMATTK.wav",
-			"endMoving": "FELMATTK.wav",
-			"wince": "highlands/FG6WNCE.wav"
+		"sound" : {
+			"attack" : "GOGGATTK.wav",
+			"defend" : "highlands/FG6DFND.wav",
+			"killed" : "highlands/FG6KILL.wav",
+			"shoot" : "highlands/FG6SHOT.wav",
+			"move" : "highlands/FG6MOVE.wav",
+			"startMoving" : "FELMATTK.wav",
+			"endMoving" : "FELMATTK.wav",
+			"wince" : "highlands/FG6WNCE.wav"
 		},
-		"speed": 8,
-		"abilities": {
-			"FLYING_ARMY": {
-				"type": "FLYING",
-				"subtype": "movementTeleporting"
+		"speed" : 8,
+		"abilities" : {
+			"FLYING_ARMY" : {
+				"type" : "FLYING",
+				"subtype" : "movementTeleporting"
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -106,11 +106,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -124,11 +124,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -142,11 +142,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -160,10 +160,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -177,11 +177,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -195,10 +195,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

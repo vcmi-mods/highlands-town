@@ -1,6 +1,6 @@
 {
 	"bmammoth" : {
-		"description": "Thanes are elite warriors who cross the battlefield by teleportation. Their mastery of fire protects them from spells of that school.",
+		"description" : "Thanes are elite warriors who cross the battlefield by teleportation. Their mastery of fire protects them from spells of that school.",
 		"name" : {
 			"plural" : "Thanes",
 			"singular" : "Thane"

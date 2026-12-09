@@ -1,65 +1,65 @@
 {
-	"bsnowbird": {
-		"description": "Falcons navigate the winds above snowy peaks. Their flight lets them cross obstacles and reach exposed enemies behind the front line.",
-		"name": {
-			"plural": "Falcons",
-			"singular": "Falcon"
+	"bsnowbird" : {
+		"description" : "Falcons navigate the winds above snowy peaks. Their flight lets them cross obstacles and reach exposed enemies behind the front line.",
+		"name" : {
+			"plural" : "Falcons",
+			"singular" : "Falcon"
 		},
-		"advMapAmount": {
-			"max": 20,
-			"min": 10
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
 		},
-		"faction": "bastille",
-		"aiValue": 532,
-		"attack": 10,
-		"cost": {
-			"gold": 350
+		"faction" : "bastille",
+		"aiValue" : 532,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 350
 		},
-		"damage": {
-			"max": 10,
-			"min": 6
+		"damage" : {
+			"max" : 10,
+			"min" : 6
 		},
-		"defense": 8,
-		"fightValue": 512,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG4.def",
-			"map": "bastille/map/creatures/AVWC156.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS156B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL156B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 8,
+		"fightValue" : 512,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG4.def",
+			"map" : "bastille/map/creatures/AVWC156.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS156B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL156B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"doubleWide": true,
-		"growth": 4,
-		"hitPoints": 30,
-		"level": 4,
-		"upgrades": [
+		"doubleWide" : true,
+		"growth" : 4,
+		"hitPoints" : 30,
+		"level" : 4,
+		"upgrades" : [
 			"bblizzardbird"
 		],
-		"sound": {
-			"attack": "bastille/FG4ATTK.wav",
-			"defend": "bastille/FG4DFND.wav",
-			"killed": "bastille/FG4KILL.wav",
-			"move": "bastille/FG4MOVE.wav",
-			"wince": "bastille/FG4WNCE.wav"
+		"sound" : {
+			"attack" : "bastille/FG4ATTK.wav",
+			"defend" : "bastille/FG4DFND.wav",
+			"killed" : "bastille/FG4KILL.wav",
+			"move" : "bastille/FG4MOVE.wav",
+			"wince" : "bastille/FG4WNCE.wav"
 		},
-		"speed": 9,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"speed" : 9,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -73,11 +73,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -91,11 +91,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -109,11 +109,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -127,11 +127,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,

@@ -1,55 +1,55 @@
 {
-	"l_astride": {
-		"class": "bpyromancer",
-		"female": true,
-		"texts": {
-			"name": "Astride",
-			"biography": "Astride (former name is Astra) was a sorceress in Enroth, she came to Vori simply because of the myterious covenant between sorceresses and dwarves. Although the covenant had became invalid recent years, she is still not willing to leave here. Maybe she is attracted by fire magic.",
-			"specialty": {
-				"description": "Casts Fireball with damage increased by 3% for each full group of N hero levels, where N is the target creature’s level (minimum 1).",
-				"tooltip": "Spell bonus: Fire Ball",
-				"name": "Fire Ball"
+	"l_astride" : {
+		"class" : "bpyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Astride",
+			"biography" : "Astride (former name is Astra) was a sorceress in Enroth, she came to Vori simply because of the myterious covenant between sorceresses and dwarves. Although the covenant had became invalid recent years, she is still not willing to leave here. Maybe she is attracted by fire magic.",
+			"specialty" : {
+				"description" : "Casts Fireball with damage increased by 3% for each full group of N hero levels, where N is the target creature’s level (minimum 1).",
+				"tooltip" : "Spell bonus: Fire Ball",
+				"name" : "Fire Ball"
 			}
 		},
-		"images": {
-			"specialtySmall": "highlands/heroes/astride/skill32-12",
-			"specialtyLarge": "highlands/heroes/astride/skill12",
-			"large": "highlands/heroes/astride/HPL003PY",
-			"small": "highlands/heroes/astride/HPS003PY"
+		"images" : {
+			"specialtySmall" : "highlands/heroes/astride/skill32-12",
+			"specialtyLarge" : "highlands/heroes/astride/skill12",
+			"large" : "highlands/heroes/astride/HPL003PY",
+			"small" : "highlands/heroes/astride/HPS003PY"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"fireball"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bdefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bdefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bjaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bjaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bbrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bbrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "fireball",
-			"spellScalingVal": 3
+		"specialty" : {
+			"spellScalingPercentage" : "fireball",
+			"spellScalingVal" : 3
 		}
 	}
 }

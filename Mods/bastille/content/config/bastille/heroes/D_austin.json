@@ -1,47 +1,47 @@
 {
-	"do_austin": {
-		"class": "bowarlord",
-		"female": false,
-		"texts": {
-			"name": "Austin",
-			"biography": "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
-			"specialty": {
-				"description": "Increases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded up).",
-				"tooltip": "Creature bonus: Ballista",
-				"name": "Ballista"
+	"do_austin" : {
+		"class" : "bowarlord",
+		"female" : false,
+		"texts" : {
+			"name" : "Austin",
+			"biography" : "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
+			"specialty" : {
+				"description" : "Increases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded up).",
+				"tooltip" : "Creature bonus: Ballista",
+				"name" : "Ballista"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/austin/skill32-4.png",
-			"specialtyLarge": "bastille/heroes/austin/skill4.png",
-			"large": "bastille/heroes/austin/HPL003DW.png",
-			"small": "bastille/heroes/austin/HPS003DW.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/austin/skill32-4.png",
+			"specialtyLarge" : "bastille/heroes/austin/skill4.png",
+			"large" : "bastille/heroes/austin/HPL003DW.png",
+			"small" : "bastille/heroes/austin/HPS003DW.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 30,
-				"min": 20
+				"creature" : "bodefender",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "artillery"
+				"level" : "advanced",
+				"skill" : "artillery"
 			}
 		],
-		"specialty": {
-			"creature": "ballista"
+		"specialty" : {
+			"creature" : "ballista"
 		}
 	}
 }

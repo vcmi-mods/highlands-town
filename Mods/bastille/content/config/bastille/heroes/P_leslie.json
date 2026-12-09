@@ -1,55 +1,55 @@
 {
-	"po_leslie": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Leslie",
-			"biography": "Leslie married a dwarf prince and then become the nobility in Vori. However, she never feels pride for that. She never condescends herslf to others while meeting with civillians. ",
-			"specialty": {
-				"description": "Receives a 5% per level bonus to Logistics skill percentage.",
-				"tooltip": "Skill bonus: Logistics",
-				"name": "Logistics"
+	"po_leslie" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Leslie",
+			"biography" : "Leslie married a dwarf prince and then become the nobility in Vori. However, she never feels pride for that. She never condescends herslf to others while meeting with civillians. ",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Logistics skill percentage.",
+				"tooltip" : "Skill bonus: Logistics",
+				"name" : "Logistics"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/leslie/skill32-16.png",
-			"specialtyLarge": "bastille/heroes/leslie/skill16.png",
-			"large": "bastille/heroes/leslie/HPL007PY.png",
-			"small": "bastille/heroes/leslie/HPS007PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/leslie/skill32-16.png",
+			"specialtyLarge" : "bastille/heroes/leslie/skill16.png",
+			"large" : "bastille/heroes/leslie/HPL007PY.png",
+			"small" : "bastille/heroes/leslie/HPS007PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"dispel"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "logistics"
+				"level" : "basic",
+				"skill" : "logistics"
 			}
 		],
-		"specialty": {
-			"secondary": "logistics",
-			"stepSize": 5
+		"specialty" : {
+			"secondary" : "logistics",
+			"stepSize" : 5
 		}
 	}
 }

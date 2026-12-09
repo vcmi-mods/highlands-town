@@ -1,6 +1,6 @@
 {
 	"bmountainguard" : {
-		"description": "Veteran guards form a resilient wall of steel. They reduce incoming damage and gain extra defence when taking a defensive stance.",
+		"description" : "Veteran guards form a resilient wall of steel. They reduce incoming damage and gain extra defence when taking a defensive stance.",
 		"name" : {
 			"plural" : "Mountain Guards",
 			"singular" : "Mountain Guard"

@@ -1,91 +1,91 @@
 {
-	"demonicfafnir": {
-		"description": "Nidhoggs are the fearsome successors to Fafnirs. Their attacks may inflict Immolation, a curse that continues to burn the victim in subsequent rounds.",
-		"name": {
-			"plural": "Nidhoggs",
-			"singular": "Nidhogg"
+	"demonicfafnir" : {
+		"description" : "Nidhoggs are the fearsome successors to Fafnirs. Their attacks may inflict Immolation, a curse that continues to burn the victim in subsequent rounds.",
+		"name" : {
+			"plural" : "Nidhoggs",
+			"singular" : "Nidhogg"
 		},
-		"advMapAmount": {
-			"max": 8,
-			"min": 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
-		"faction": "highlands",
-		"aiValue": 9137,
-		"attack": 26,
-		"cost": {
-			"gold": 4000,
-			"mercury": 2
+		"faction" : "highlands",
+		"aiValue" : 9137,
+		"attack" : 26,
+		"cost" : {
+			"gold" : 4000,
+			"mercury" : 2
 		},
-		"damage": {
-			"max": 50,
-			"min": 40
+		"damage" : {
+			"max" : 50,
+			"min" : 40
 		},
-		"defense": 26,
-		"fightValue": 7053,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG7U.def",
-			"map": "highlands/map/creatures/AVWC163.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS163B.png",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL163B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.5,
-				"attack": 1,
-				"idle": 10
+		"defense" : 26,
+		"fightValue" : 7053,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG7U.def",
+			"map" : "highlands/map/creatures/AVWC163.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS163B.png",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL163B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"doubleWide": true,
-		"growth": 1,
-		"hitPoints": 275,
-		"level": 7,
-		"sound": {
-			"attack": "highlands/FG7ATTK.wav",
-			"defend": "highlands/FG7DFND.wav",
-			"killed": "highlands/FG7KILL.wav",
-			"move": "highlands/FG7MOVE.wav",
-			"wince": "highlands/FG7WNCE.wav"
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 275,
+		"level" : 7,
+		"sound" : {
+			"attack" : "highlands/FG7ATTK.wav",
+			"defend" : "highlands/FG7DFND.wav",
+			"killed" : "highlands/FG7KILL.wav",
+			"move" : "highlands/FG7MOVE.wav",
+			"wince" : "highlands/FG7WNCE.wav"
 		},
-		"speed": 14,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"speed" : 14,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"dragon": {
-				"type": "DRAGON_NATURE"
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"basicSlayer": {
-				"type": "KING",
-				"val": 0
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 0
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
 			},
-			"burningAttack": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "spell.nighoggCurse",
-				"val": 25,
-				"addInfo": 2
+			"burningAttack" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "spell.nighoggCurse",
+				"val" : 25,
+				"addInfo" : 2
 			},
-			"spellImmunity": {
-				"type": "LEVEL_SPELL_IMMUNITY",
-				"val": 3
+			"spellImmunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 3
 			},
-			"dragonSkeleton": {
-				"type": "SKELETON_TRANSFORMER_TARGET",
-				"subtype": "boneDragon"
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -99,11 +99,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -117,11 +117,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -135,10 +135,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -152,11 +152,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -170,11 +170,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "creature.boneDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "creature.boneDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -188,11 +188,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "creature.ghostDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "creature.ghostDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -206,12 +206,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FEARFUL",
-					"valueType": "INDEPENDENT_MIN",
-					"val": 0
+				"bonus" : {
+					"type" : "FEARFUL",
+					"valueType" : "INDEPENDENT_MIN",
+					"val" : 0
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -225,10 +225,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RECEPTIVE"
+				"bonus" : {
+					"type" : "RECEPTIVE"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

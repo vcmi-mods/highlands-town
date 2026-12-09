@@ -1,11 +1,11 @@
 {
-	"name": "Highlands Heritage (2.27)",
-	"description": "Historical Highlands Heritage 2.27, restored for VCMI 1.8. Enable only one Highlands generation.",
-	"author": "FF Team, mod : Ben Yan",
-	"contact": "http://forum.vcmi.eu/index.php",
-	"version": "2.27",
-	"modType": "Town",
-	"conflicts": [
+	"name" : "Highlands Heritage (2.27)",
+	"description" : "Historical Highlands Heritage 2.27, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"author" : "FF Team, mod : Ben Yan",
+	"contact" : "http://forum.vcmi.eu/index.php",
+	"version" : "2.27",
+	"modType" : "Town",
+	"conflicts" : [
 		"bastille",
 		"bastille-old",
 		"highlands-legacy",
@@ -14,144 +14,144 @@
 		"highlands-town.renaissance",
 		"highlands-town.modern"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"changelog": {
-		"2.27": [
+	"changelog" : {
+		"2.27" : [
 			"Fixed townscreen palette"
 		],
-		"2.26": [
+		"2.26" : [
 			"Converted BMPs to PNGs"
 		],
-		"2.25": [
+		"2.25" : [
 			"Added Czech translation by George King"
 		],
-		"2.24": [
+		"2.24" : [
 			"Added flagport frames (Kingdom Overwiev window)"
 		],
-		"2.23": [
+		"2.23" : [
 			"Another update to vcmi-1.7 format",
 			"missing creature ability icons added"
 		],
-		"2.22": [
+		"2.22" : [
 			"Update to vcmi-1.7 format"
 		],
-		"2.21": [
+		"2.21" : [
 			"kdmcser fix."
 		],
-		"2.20": [
+		"2.20" : [
 			"Fixed and upgraded by Ben Yan, with Magma Dragon and new town screen."
 		],
-		"2.10": [
+		"2.10" : [
 			"Fixed Polish translation integrity with original game version by Yoshiro."
 		],
-		"2.09": [
+		"2.09" : [
 			"Updated polish translation"
 		],
-		"2.08": [
+		"2.08" : [
 			"Polish translation by FallainBlack"
 		],
-		"2.07": [
+		"2.07" : [
 			"Update to vcmi-1.6 format"
 		],
-		"2.06": [
+		"2.06" : [
 			"Updated russian translation"
 		],
-		"2.05": [
+		"2.05" : [
 			"Russian translation by Anton Sergeew"
 		],
-		"2.04": [
+		"2.04" : [
 			"Fix shadow issues on the long house by Fabrice-TIERCELIN"
 		],
-		"2.03": [
+		"2.03" : [
 			"New town theme by Fabrice-TIERCELIN and AI Udio"
 		],
-		"2.02": [
+		"2.02" : [
 			"Fixed the creatures' stackExp, the commander and other bugs"
 		],
-		"2.01": [
+		"2.01" : [
 			"Update to vcmi-1.4 version"
 		],
-		"2.00": [
+		"2.00" : [
 			"Update to 2.00 version"
 		],
-		"1.10": [
+		"1.10" : [
 			"Chinese translation from https://www.h3wog.com/thread-77661-1-1.html"
 		],
-		"1.09": [
+		"1.09" : [
 			"Update to vcmi-1.3"
 		],
-		"1.08": [
+		"1.08" : [
 			"New DAEMON_SUMMONING format",
 			"Arrow towers icons"
 		],
-		"1.07": [
+		"1.07" : [
 			"Partial grail building support"
 		],
-		"1.06": [
+		"1.06" : [
 			"Partial special buildings support"
 		],
-		"1.05": [
+		"1.05" : [
 			"new interface and new abilities, new lvl 6 creatures!"
 		],
-		"1.02": [
+		"1.02" : [
 			"Added new commander",
 			"Cosmetic fixes"
 		],
-		"1.01": [
+		"1.01" : [
 			"Bug fixes"
 		],
-		"1.00": [
+		"1.00" : [
 			"Initial release"
 		]
 	},
-	"german": {
-		"name": "Hochland Heritage (2.27)",
-		"description": "Hochland Stadt",
-		"translations": [
+	"german" : {
+		"name" : "Hochland Heritage (2.27)",
+		"description" : "Hochland Stadt",
+		"translations" : [
 			"translation/highlands/german.json"
 		]
 	},
-	"chinese": {
-		"name": "堡垒 Heritage (2.27)",
-		"description": "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
-		"translations": [
+	"chinese" : {
+		"name" : "堡垒 Heritage (2.27)",
+		"description" : "堡垒取材自北欧神话，是一个矮人的种族，位于矮人故乡的北方大陆沃里。矮人战士擅长防御，法师则擅长火系魔法。和壁垒关系较为密切，但并不是对立或从中独立的种族。",
+		"translations" : [
 			"translation/highlands/chinese.json"
 		]
 	},
-	"czech": {
-		"name": "Vrchovina Heritage (2.27)",
-		"description": "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a moc ohně i ledu.",
-		"translations": [
+	"czech" : {
+		"name" : "Vrchovina Heritage (2.27)",
+		"description" : "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a moc ohně i ledu.",
+		"translations" : [
 			"translation/highlands/czech.json"
 		]
 	},
-	"french": {
-		"name": "Plateau Heritage (2.27)",
-		"description": "La ville des hauts plateaux",
-		"translations": [
+	"french" : {
+		"name" : "Plateau Heritage (2.27)",
+		"description" : "La ville des hauts plateaux",
+		"translations" : [
 			"translation/highlands/french.json"
 		]
 	},
-	"russian": {
-		"name": "Высокогорье Heritage (2.27)",
-		"description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
-		"translations": [
+	"russian" : {
+		"name" : "Высокогорье Heritage (2.27)",
+		"description" : "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
+		"translations" : [
 			"translation/highlands/russian.json"
 		]
 	},
-	"polish": {
-		"name": "Warownia Heritage (2.27)",
-		"description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Fire i Magma Dragons oraz niezależne siedlisko Amazonek i Walkirii. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
-		"translations": [
+	"polish" : {
+		"name" : "Warownia Heritage (2.27)",
+		"description" : "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Fire i Magma Dragons oraz niezależne siedlisko Amazonek i Walkirii. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+		"translations" : [
 			"translation/highlands/polish.json"
 		]
 	},
-	"factions": [
+	"factions" : [
 		"config/highlands/town"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/highlands/creatures/defender.json",
 		"config/highlands/creatures/mountainguard.json",
 		"config/highlands/creatures/javeliner.json",
@@ -171,11 +171,11 @@
 		"config/highlands/creatures/bcommander.json",
 		"config/highlands/dwarftank/tank.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/highlands/classes/warlord.json",
 		"config/highlands/classes/pyroma.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/highlands/heroes/A_daive.json",
 		"config/highlands/heroes/B_richmond.json",
 		"config/highlands/heroes/C_harrigan.json",
@@ -193,25 +193,25 @@
 		"config/highlands/heroes/O_melisa.json",
 		"config/highlands/heroes/P_leslie.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/highlands/dwarftank/tankArt.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/highlands/NewOldSpells/liquidFlame.json",
 		"config/highlands/NewOldSpells/Barbarity.json",
 		"config/highlands/NewOldSpells/fireVulnerability.json"
 	],
-	"skills": [
+	"skills" : [
 		"config/highlands/dwarftank/artillery.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/highlands/dwellings.json"
 	],
-	"keepDisabled": true,
-	"scripts": {
-		"core:timed": {
-			"patches": {
-				"append": "highlands/patches/melisaFireShieldCap"
+	"keepDisabled" : true,
+	"scripts" : {
+		"core:timed" : {
+			"patches" : {
+				"append" : "highlands/patches/melisaFireShieldCap"
 			}
 		}
 	}

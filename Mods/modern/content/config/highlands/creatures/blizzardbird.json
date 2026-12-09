@@ -1,6 +1,6 @@
 {
 	"bblizzardbird" : {
-		"description": "Blizzard Falcons carry the chill of the mountain storms into battle. Their attacks may unleash an Ice Bolt, and water magic cannot harm them through spell damage.",
+		"description" : "Blizzard Falcons carry the chill of the mountain storms into battle. Their attacks may unleash an Ice Bolt, and water magic cannot harm them through spell damage.",
 		"name" : {
 			"plural" : "Blizzard Falcons",
 			"singular" : "Blizzard Falcon"

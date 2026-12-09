@@ -1,0 +1,18 @@
+{
+	"mod.name": "Warownia",
+	"mod.description": "Warownia i Bastille: pięć generacji w jednym modzie. Modern włączony domyślnie. W launcherze wybierz jeden wzajemnie wykluczający się wariant. Bastille Original wymaga terenu Iceland.",
+	"mod.bastille.name": "Bastille Original (1.11)",
+	"mod.bastille.description": "Pierwotna Bastille z lodowym terenem Iceland i Einherjarami. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+	"mod.classic.name": "Warownia Classic (1.10)",
+	"mod.classic.description": "Śnieżna Warownia z Fafnirami i Einherjarami. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+	"mod.heritage.name": "Warownia Heritage (2.27)",
+	"mod.heritage.description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Fire i Magma Dragons oraz niezależne siedlisko Amazonek i Walkirii. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację.",
+	"mod.modern.name": "Warownia Modern",
+	"mod.modern.description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Wersja dla VCMI 1.8. Działa bez Bulwark; przy aktywnym Bulwark automatycznie włącza zgodność run. Wariant domyślny. Wybór innej generacji wyłącza Modern.",
+	"mod.modern.gamebalance.name": "Balans gry (HotA)",
+	"mod.modern.gamebalance.description": "Zmiany z uwzględnieniem balansu HotA.",
+	"mod.modern.gamebalance.heroes.name": "Balans bohaterów (HotA)",
+	"mod.modern.gamebalance.heroes.description": "Zmiany z uwzględnieniem balansu HotA.",
+	"mod.renaissance.name": "Warownia Renaissance (2.10)",
+	"mod.renaissance.description": "Nowe miasto krasnoludów w stylu skadynawskim, Warownia, położone w ośnieżonych górach. Historyczny wybór jednej z dwóch linii jednostek poziomu 7: Fafnirów lub Amazonek. Odtworzona dla VCMI 1.8. Włącz tylko jedną generację."
+}

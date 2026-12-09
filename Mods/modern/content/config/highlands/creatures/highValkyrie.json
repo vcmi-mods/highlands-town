@@ -1,42 +1,42 @@
 {
-	"valkyrieHigh": {
-		"description": "Valkyries combine powerful ranged attacks with Bless and fiery missiles. Their close-combat training lets them fight without a melee penalty.",
-		"name": {
-			"plural": "Valkyries",
-			"singular": "Valkyrie"
+	"valkyrieHigh" : {
+		"description" : "Valkyries combine powerful ranged attacks with Bless and fiery missiles. Their close-combat training lets them fight without a melee penalty.",
+		"name" : {
+			"plural" : "Valkyries",
+			"singular" : "Valkyrie"
 		},
-		"advMapAmount": {
-			"max": 8,
-			"min": 3
+		"advMapAmount" : {
+			"max" : 8,
+			"min" : 3
 		},
-		"faction": "highlands",
-		"aiValue": 6672,
-		"attack": 24,
-		"cost": {
-			"gold": 4000,
-			"gems": 2
+		"faction" : "highlands",
+		"aiValue" : 6672,
+		"attack" : 24,
+		"cost" : {
+			"gold" : 4000,
+			"gems" : 2
 		},
-		"damage": {
-			"max": 60,
-			"min": 40
+		"damage" : {
+			"max" : 60,
+			"min" : 40
 		},
-		"defense": 24,
-		"fightValue": 6438,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG8U.def",
-			"map": "highlands/map/creatures/AVWCFG8U.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPRSex02.png",
-			"iconLarge": "highlands/iconsBig/creatures/CPRLex02.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 24,
+		"fightValue" : 6438,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG8U.def",
+			"map" : "highlands/map/creatures/AVWCFG8U.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPRSex02.png",
+			"iconLarge" : "highlands/iconsBig/creatures/CPRLex02.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "highlands/battle/creatures/projectile/PPAMA.def",
-				"attackClimaxFrame": 5,
-				"frameAngles": [
+			"missile" : {
+				"projectile" : "highlands/battle/creatures/projectile/PPAMA.def",
+				"attackClimaxFrame" : 5,
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -47,65 +47,65 @@
 					-72,
 					-90
 				],
-				"offset": {
-					"lowerX": 28,
-					"lowerY": 3,
-					"middleX": 62,
-					"middleY": -53,
-					"upperX": 37,
-					"upperY": -98
+				"offset" : {
+					"lowerX" : 28,
+					"lowerY" : 3,
+					"middleX" : 62,
+					"middleY" : -53,
+					"upperX" : 37,
+					"upperY" : -98
 				}
 			}
 		},
-		"growth": 1,
-		"hitPoints": 200,
-		"level": 7,
-		"shots": 6,
-		"sound": {
-			"attack": "highlands/CFG8ATTK.wav",
-			"defend": "SWRDDFND",
-			"killed": "highlands/CFG8KILL.wav",
-			"shoot": "STORSHOT",
-			"move": "highlands/CFG8MOVE.wav",
-			"wince": "highlands/CFG8WNCE.wav"
+		"growth" : 1,
+		"hitPoints" : 200,
+		"level" : 7,
+		"shots" : 6,
+		"sound" : {
+			"attack" : "highlands/CFG8ATTK.wav",
+			"defend" : "SWRDDFND",
+			"killed" : "highlands/CFG8KILL.wav",
+			"shoot" : "STORSHOT",
+			"move" : "highlands/CFG8MOVE.wav",
+			"wince" : "highlands/CFG8WNCE.wav"
 		},
-		"speed": 11,
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"speed" : 11,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"casts": {
-				"type": "CASTS",
-				"val": 2
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 2
 			},
-			"lightningStrike": {
-				"hidden": true,
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "spell.fireBolt",
-				"val": 1
+			"lightningStrike" : {
+				"hidden" : true,
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "spell.fireBolt",
+				"val" : 1
 			},
-			"basicSlayer": {
-				"type": "KING",
-				"val": 2
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 2
 			},
-			"castsBless": {
-				"type": "ENCHANTER",
-				"subtype": "spell.bless",
-				"val": 3,
-				"addInfo": 3,
-				"icon": "highlands/icons/bonusIcons/bless3.png"
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.bless",
+				"val" : 3,
+				"addInfo" : 3,
+				"icon" : "highlands/icons/bonusIcons/bless3.png"
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "primarySkill.attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "primarySkill.attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -119,11 +119,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "primarySkill.defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "primarySkill.defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -137,11 +137,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -155,11 +155,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -173,10 +173,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -190,10 +190,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

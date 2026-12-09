@@ -1,6 +1,6 @@
 {
 	"bflameglad" : {
-		"description": "Flame Gladiators sweep through several neighbouring enemies in one strike. Their attacks leave no opening for retaliation.",
+		"description" : "Flame Gladiators sweep through several neighbouring enemies in one strike. Their attacks leave no opening for retaliation.",
 		"name" : {
 			"plural" : "Flame Gladiators",
 			"singular" : "Flame Gladiator"

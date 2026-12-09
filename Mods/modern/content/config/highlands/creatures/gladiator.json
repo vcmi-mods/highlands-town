@@ -1,6 +1,6 @@
 {
 	"bgladiator" : {
-		"description": "Gladiators are disciplined close-combat fighters. They bring the strength and endurance of the arena to the mountain armies.",
+		"description" : "Gladiators are disciplined close-combat fighters. They bring the strength and endurance of the arena to the mountain armies.",
 		"name" : {
 			"plural" : "Gladiators",
 			"singular" : "Gladiator"

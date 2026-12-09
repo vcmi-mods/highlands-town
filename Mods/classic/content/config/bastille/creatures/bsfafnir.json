@@ -1,84 +1,84 @@
 {
-	"bsfafnir": {
-		"description": "Fafnirs are winged dragons of the mountains. Their breath can strike a second creature behind the target, and lesser spells cannot affect them.",
-		"name": {
-			"plural": "Fafnirs",
-			"singular": "Fafnir"
+	"bsfafnir" : {
+		"description" : "Fafnirs are winged dragons of the mountains. Their breath can strike a second creature behind the target, and lesser spells cannot affect them.",
+		"name" : {
+			"plural" : "Fafnirs",
+			"singular" : "Fafnir"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 4
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
 		},
-		"faction": "bastille",
-		"aiValue": 6216,
-		"attack": 21,
-		"cost": {
-			"gold": 2400,
-			"mercury": 1
+		"faction" : "bastille",
+		"aiValue" : 6216,
+		"attack" : 21,
+		"cost" : {
+			"gold" : 2400,
+			"mercury" : 1
 		},
-		"damage": {
-			"max": 40,
-			"min": 30
+		"damage" : {
+			"max" : 40,
+			"min" : 30
 		},
-		"defense": 21,
-		"fightValue": 4952,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG7.def",
-			"map": "bastille/map/creatures/AVWC162.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS162B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL162B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.5,
-				"attack": 1,
-				"idle": 10.5
+		"defense" : 21,
+		"fightValue" : 4952,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG7.def",
+			"map" : "bastille/map/creatures/AVWC162.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS162B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL162B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10.5
 			}
 		},
-		"doubleWide": true,
-		"growth": 1,
-		"hitPoints": 200,
-		"level": 7,
-		"upgrades": [
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 200,
+		"level" : 7,
+		"upgrades" : [
 			"demonicfafnir"
 		],
-		"sound": {
-			"attack": "bastille/FG7ATTK.wav",
-			"defend": "bastille/FG7DFND.wav",
-			"killed": "bastille/FG7KILL.wav",
-			"move": "bastille/FG7MOVE.wav",
-			"wince": "bastille/FG7WNCE.wav"
+		"sound" : {
+			"attack" : "bastille/FG7ATTK.wav",
+			"defend" : "bastille/FG7DFND.wav",
+			"killed" : "bastille/FG7KILL.wav",
+			"move" : "bastille/FG7MOVE.wav",
+			"wince" : "bastille/FG7WNCE.wav"
 		},
-		"speed": 9,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"speed" : 9,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"dragon": {
-				"type": "DRAGON_NATURE"
+			"dragon" : {
+				"type" : "DRAGON_NATURE"
 			},
-			"basicSlayer": {
-				"type": "KING",
-				"val": 0
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 0
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"spellImmunity": {
-				"type": "LEVEL_SPELL_IMMUNITY",
-				"val": 3
+			"spellImmunity" : {
+				"type" : "LEVEL_SPELL_IMMUNITY",
+				"val" : 3
 			},
-			"dragonSkeleton": {
-				"type": "SKELETON_TRANSFORMER_TARGET",
-				"subtype": "boneDragon"
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -92,11 +92,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -110,11 +110,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -128,10 +128,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -145,11 +145,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -163,11 +163,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "creature.boneDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "creature.boneDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -181,11 +181,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "creature.ghostDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "creature.ghostDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -199,12 +199,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FEARFUL",
-					"valueType": "INDEPENDENT_MIN",
-					"val": 0
+				"bonus" : {
+					"type" : "FEARFUL",
+					"valueType" : "INDEPENDENT_MIN",
+					"val" : 0
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -218,10 +218,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RECEPTIVE"
+				"bonus" : {
+					"type" : "RECEPTIVE"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

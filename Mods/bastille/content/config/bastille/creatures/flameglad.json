@@ -1,64 +1,64 @@
 {
-	"boflameglad": {
-		"description": "Flame Gladiators sweep through several neighbouring enemies in one strike. Their attacks leave no opening for retaliation.",
-		"name": {
-			"plural": "Flame Gladiators",
-			"singular": "Flame Gladiator"
+	"boflameglad" : {
+		"description" : "Flame Gladiators sweep through several neighbouring enemies in one strike. Their attacks leave no opening for retaliation.",
+		"name" : {
+			"plural" : "Flame Gladiators",
+			"singular" : "Flame Gladiator"
 		},
-		"advMapAmount": {
-			"max": 12,
-			"min": 8
+		"advMapAmount" : {
+			"max" : 12,
+			"min" : 8
 		},
-		"faction": "bastille-old",
-		"aiValue": 1523,
-		"attack": 14,
-		"cost": {
-			"gold": 700
+		"faction" : "bastille-old",
+		"aiValue" : 1523,
+		"attack" : 14,
+		"cost" : {
+			"gold" : 700
 		},
-		"damage": {
-			"max": 14,
-			"min": 12
+		"damage" : {
+			"max" : 14,
+			"min" : 12
 		},
-		"defense": 14,
-		"fightValue": 1369,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG5U.def",
-			"map": "bastille/map/creatures/AVWC159.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS159B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL159B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 14,
+		"fightValue" : 1369,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG5U.def",
+			"map" : "bastille/map/creatures/AVWC159.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS159B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL159B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 3,
-		"hitPoints": 60,
-		"level": 5,
-		"sound": {
-			"attack": "bastille/FG5UATTK.wav",
-			"defend": "bastille/FG5UDFND.wav",
-			"killed": "bastille/FG5UKILL.wav",
-			"move": "bastille/FG5UMOVE.wav",
-			"wince": "bastille/FG5UWNCE.wav"
+		"growth" : 3,
+		"hitPoints" : 60,
+		"level" : 5,
+		"sound" : {
+			"attack" : "bastille/FG5UATTK.wav",
+			"defend" : "bastille/FG5UDFND.wav",
+			"killed" : "bastille/FG5UKILL.wav",
+			"move" : "bastille/FG5UMOVE.wav",
+			"wince" : "bastille/FG5UWNCE.wav"
 		},
-		"speed": 7,
-		"abilities": {
-			"threeHeads": {
-				"type": "THREE_HEADED_ATTACK"
+		"speed" : 7,
+		"abilities" : {
+			"threeHeads" : {
+				"type" : "THREE_HEADED_ATTACK"
 			},
-			"noRetaliation": {
-				"type": "BLOCKS_RETALIATION"
+			"noRetaliation" : {
+				"type" : "BLOCKS_RETALIATION"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -72,11 +72,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -90,11 +90,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -108,11 +108,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -126,10 +126,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -143,11 +143,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -161,11 +161,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "SPELL_DAMAGE_REDUCTION",
-					"subtype": "fire"
+				"bonus" : {
+					"type" : "SPELL_DAMAGE_REDUCTION",
+					"subtype" : "fire"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,

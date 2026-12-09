@@ -1,49 +1,49 @@
 {
-	"bjaveliner": {
-		"description": "Mountain skirmishers hurl javelins at distant enemies and fight just as effectively in close combat. They support the shield line from behind.",
-		"name": {
-			"plural": "Javeliners",
-			"singular": "Javeliner"
+	"bjaveliner" : {
+		"description" : "Mountain skirmishers hurl javelins at distant enemies and fight just as effectively in close combat. They support the shield line from behind.",
+		"name" : {
+			"plural" : "Javeliners",
+			"singular" : "Javeliner"
 		},
-		"advMapAmount": {
-			"max": 30,
-			"min": 16
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 16
 		},
-		"faction": "highlands",
-		"aiValue": 211,
-		"attack": 6,
-		"cost": {
-			"gold": 100
+		"faction" : "highlands",
+		"aiValue" : 211,
+		"attack" : 6,
+		"cost" : {
+			"gold" : 100
 		},
-		"damage": {
-			"max": 4,
-			"min": 2
+		"damage" : {
+			"max" : 4,
+			"min" : 2
 		},
-		"defense": 5,
-		"fightValue": 218,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG2.def",
-			"map": "highlands/map/creatures/AVWC152.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS152B",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL152B",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 5,
+		"fightValue" : 218,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG2.def",
+			"map" : "highlands/map/creatures/AVWC152.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS152B",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL152B",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "PPLIZAX.DEF",
-				"attackClimaxFrame": 9,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"missile" : {
+				"projectile" : "PPLIZAX.DEF",
+				"attackClimaxFrame" : 9,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -59,37 +59,37 @@
 				]
 			}
 		},
-		"growth": 9,
-		"hitPoints": 15,
-		"level": 2,
-		"upgrades": [
+		"growth" : 9,
+		"hitPoints" : 15,
+		"level" : 2,
+		"upgrades" : [
 			"bharpooner"
 		],
-		"shots": 4,
-		"sound": {
-			"attack": "highlands/FG2ATTK.wav",
-			"defend": "highlands/FG2DFND.wav",
-			"killed": "highlands/FG2KILL.wav",
-			"shoot": "highlands/FG2SHOT.wav",
-			"move": "highlands/FG2MOVE.wav",
-			"wince": "highlands/FG2WNCE.wav"
+		"shots" : 4,
+		"sound" : {
+			"attack" : "highlands/FG2ATTK.wav",
+			"defend" : "highlands/FG2DFND.wav",
+			"killed" : "highlands/FG2KILL.wav",
+			"shoot" : "highlands/FG2SHOT.wav",
+			"move" : "highlands/FG2MOVE.wav",
+			"wince" : "highlands/FG2WNCE.wav"
 		},
-		"speed": 5,
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"speed" : 5,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -103,11 +103,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -121,11 +121,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -139,11 +139,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -157,10 +157,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -174,11 +174,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -192,10 +192,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

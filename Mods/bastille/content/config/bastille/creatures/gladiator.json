@@ -1,59 +1,59 @@
 {
-	"bogladiator": {
-		"description": "Gladiators are disciplined close-combat fighters. They bring the strength and endurance of the arena to the mountain armies.",
-		"name": {
-			"plural": "Gladiators",
-			"singular": "Gladiator"
+	"bogladiator" : {
+		"description" : "Gladiators are disciplined close-combat fighters. They bring the strength and endurance of the arena to the mountain armies.",
+		"name" : {
+			"plural" : "Gladiators",
+			"singular" : "Gladiator"
 		},
-		"advMapAmount": {
-			"max": 16,
-			"min": 8
+		"advMapAmount" : {
+			"max" : 16,
+			"min" : 8
 		},
-		"faction": "bastille-old",
-		"aiValue": 891,
-		"attack": 13,
-		"cost": {
-			"gold": 600
+		"faction" : "bastille-old",
+		"aiValue" : 891,
+		"attack" : 13,
+		"cost" : {
+			"gold" : 600
 		},
-		"damage": {
-			"max": 14,
-			"min": 12
+		"damage" : {
+			"max" : 14,
+			"min" : 12
 		},
-		"defense": 12,
-		"fightValue": 815,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG5.def",
-			"map": "bastille/map/creatures/AVWC158.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS158B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL158B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 12,
+		"fightValue" : 815,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG5.def",
+			"map" : "bastille/map/creatures/AVWC158.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS158B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL158B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 3,
-		"hitPoints": 50,
-		"level": 5,
-		"upgrades": [
+		"growth" : 3,
+		"hitPoints" : 50,
+		"level" : 5,
+		"upgrades" : [
 			"boflameglad"
 		],
-		"sound": {
-			"attack": "bastille/FG5ATTK.wav",
-			"defend": "bastille/FG5DFND.wav",
-			"killed": "bastille/FG5KILL.wav",
-			"move": "bastille/FG5MOVE.wav",
-			"wince": "bastille/FG5WNCE.wav"
+		"sound" : {
+			"attack" : "bastille/FG5ATTK.wav",
+			"defend" : "bastille/FG5DFND.wav",
+			"killed" : "bastille/FG5KILL.wav",
+			"move" : "bastille/FG5MOVE.wav",
+			"wince" : "bastille/FG5WNCE.wav"
 		},
-		"speed": 6,
-		"stackExperience": [
+		"speed" : 6,
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -67,11 +67,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -85,11 +85,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -103,11 +103,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -121,10 +121,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -138,11 +138,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -156,10 +156,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

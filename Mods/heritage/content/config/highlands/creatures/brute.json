@@ -1,69 +1,69 @@
 {
-	"bbrute": {
-		"description": "Brutes meet danger head-on. Their fearlessness makes them reliable assault troops even in the face of terrifying enemies.",
-		"name": {
-			"plural": "Brutes",
-			"singular": "Brute"
+	"bbrute" : {
+		"description" : "Brutes meet danger head-on. Their fearlessness makes them reliable assault troops even in the face of terrifying enemies.",
+		"name" : {
+			"plural" : "Brutes",
+			"singular" : "Brute"
 		},
-		"advMapAmount": {
-			"max": 25,
-			"min": 12
+		"advMapAmount" : {
+			"max" : 25,
+			"min" : 12
 		},
-		"faction": "highlands",
-		"aiValue": 299,
-		"attack": 9,
-		"cost": {
-			"gold": 200
+		"faction" : "highlands",
+		"aiValue" : 299,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 200
 		},
-		"damage": {
-			"max": 5,
-			"min": 4
+		"damage" : {
+			"max" : 5,
+			"min" : 4
 		},
-		"defense": 6,
-		"fightValue": 299,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG3.def",
-			"map": "highlands/map/creatures/AVWC154.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS154B",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL154B",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 6,
+		"fightValue" : 299,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG3.def",
+			"map" : "highlands/map/creatures/AVWC154.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS154B",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL154B",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 7,
-		"horde": 3,
-		"hitPoints": 20,
-		"level": 3,
-		"upgrades": [
+		"growth" : 7,
+		"horde" : 3,
+		"hitPoints" : 20,
+		"level" : 3,
+		"upgrades" : [
 			"bberserker"
 		],
-		"sound": {
-			"attack": "highlands/FG3ATTK.wav",
-			"defend": "highlands/FG3DFND.wav",
-			"killed": "highlands/FG3KILL.wav",
-			"move": "highlands/FG3MOVE.wav",
-			"wince": "highlands/FG3WNCE.wav"
+		"sound" : {
+			"attack" : "highlands/FG3ATTK.wav",
+			"defend" : "highlands/FG3DFND.wav",
+			"killed" : "highlands/FG3KILL.wav",
+			"move" : "highlands/FG3MOVE.wav",
+			"wince" : "highlands/FG3WNCE.wav"
 		},
-		"speed": 7,
-		"abilities": {
-			"fearless": {
-				"type": "FEARFUL",
-				"valueType": "INDEPENDENT_MIN",
-				"val": 0,
-				"description": "{Fearless}\nImmune to Fear ability",
-				"icon": "highlands/icons/bonusIcons/e_fearl.png"
+		"speed" : 7,
+		"abilities" : {
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "INDEPENDENT_MIN",
+				"val" : 0,
+				"description" : "{Fearless}\nImmune to Fear ability",
+				"icon" : "highlands/icons/bonusIcons/e_fearl.png"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -77,11 +77,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -95,11 +95,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -113,10 +113,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -130,11 +130,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -148,10 +148,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

@@ -1,0 +1,11 @@
+{
+	"mod.name": "Plateau",
+	"mod.heritage.name": "Plateau Heritage (2.27)",
+	"mod.heritage.description": "La ville des hauts plateaux",
+	"mod.modern.name": "Plateau Modern",
+	"mod.modern.description": "La ville des hauts plateaux",
+	"mod.modern.gamebalance.name": "Équilibre du jeu",
+	"mod.modern.gamebalance.description": "Équilibre de la faction des Hautes Terres.",
+	"mod.modern.gamebalance.heroes.name": "Héros",
+	"mod.modern.gamebalance.heroes.description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres."
+}

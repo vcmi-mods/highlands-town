@@ -1,86 +1,86 @@
 {
-	"boseinherjar": {
-		"description": "Einherjar are spectral warriors summoned from fallen allies. These flying, nonliving troops resist mind magic and can cast random beneficial spells.",
-		"name": {
-			"plural": "Einherjars",
-			"singular": "Einherjar"
+	"boseinherjar" : {
+		"description" : "Einherjar are spectral warriors summoned from fallen allies. These flying, nonliving troops resist mind magic and can cast random beneficial spells.",
+		"name" : {
+			"plural" : "Einherjars",
+			"singular" : "Einherjar"
 		},
-		"advMapAmount": {
-			"max": 20,
-			"min": 10
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 10
 		},
-		"faction": "bastille-old",
-		"special": true,
-		"aiValue": 532,
-		"attack": 10,
-		"cost": {
-			"gold": 350
+		"faction" : "bastille-old",
+		"special" : true,
+		"aiValue" : 532,
+		"attack" : 10,
+		"cost" : {
+			"gold" : 350
 		},
-		"damage": {
-			"max": 10,
-			"min": 6
+		"damage" : {
+			"max" : 10,
+			"min" : 6
 		},
-		"defense": 8,
-		"fightValue": 512,
-		"graphics": {
-			"animation": "bastille/battle/creatures/HL6_einherjar.def",
-			"map": "bastille/map/creatures/AVWCEXT.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrSEXTB.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrLEXTB.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 8,
+		"fightValue" : 512,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/HL6_einherjar.def",
+			"map" : "bastille/map/creatures/AVWCEXT.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrSEXTB.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrLEXTB.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"doubleWide": false,
-		"growth": 4,
-		"hitPoints": 35,
-		"level": 4,
-		"sound": {
-			"attack": "ENERATTK.wav",
-			"defend": "ENERDFND.wav",
-			"killed": "ENERKILL.wav",
-			"move": "ENERMOVE.wav",
-			"wince": "ENERWNCE.wav"
+		"doubleWide" : false,
+		"growth" : 4,
+		"hitPoints" : 35,
+		"level" : 4,
+		"sound" : {
+			"attack" : "ENERATTK.wav",
+			"defend" : "ENERDFND.wav",
+			"killed" : "ENERKILL.wav",
+			"move" : "ENERMOVE.wav",
+			"wince" : "ENERWNCE.wav"
 		},
-		"speed": 9,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"speed" : 9,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"nonLiving": {
-				"type": "NON_LIVING"
+			"nonLiving" : {
+				"type" : "NON_LIVING"
 			},
-			"immuneToMind": {
-				"type": "MIND_IMMUNITY"
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
 			},
-			"spellsLength": {
-				"type": "CREATURE_ENCHANT_POWER",
-				"val": 5
+			"spellsLength" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 5
 			},
-			"randomSpellcaster": {
-				"type": "RANDOM_SPELLCASTER",
-				"val": 2
+			"randomSpellcaster" : {
+				"type" : "RANDOM_SPELLCASTER",
+				"val" : 2
 			},
-			"casts": {
-				"type": "CASTS",
-				"val": 4
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 4
 			},
-			"selfLuck": {
-				"type": "LUCK",
-				"val": 1,
-				"valueType": "AT_LEAST"
+			"selfLuck" : {
+				"type" : "LUCK",
+				"val" : 1,
+				"valueType" : "AT_LEAST"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -94,11 +94,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -112,11 +112,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -130,11 +130,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,

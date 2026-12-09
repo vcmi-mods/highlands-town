@@ -1,58 +1,58 @@
 {
-	"mo_mildura": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Mildura",
-			"biography": "As an assistant for Sanya the cleric, Mildura spent her early years in a monastery in Erathia. She found her behavior is totally different from other dwarves when she back home. However, she never give up to humanize the people in her hometown, by using the truth she had learned previously.",
-			"specialty": {
-				"description": "Increases kingdom's crystal production by 1 per day.",
-				"tooltip": "+1 Crystal per day",
-				"name": "+1 Crystal"
+	"mo_mildura" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Mildura",
+			"biography" : "As an assistant for Sanya the cleric, Mildura spent her early years in a monastery in Erathia. She found her behavior is totally different from other dwarves when she back home. However, she never give up to humanize the people in her hometown, by using the truth she had learned previously.",
+			"specialty" : {
+				"description" : "Increases kingdom's crystal production by 1 per day.",
+				"tooltip" : "+1 Crystal per day",
+				"name" : "+1 Crystal"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/mildura/skill32-13.png",
-			"specialtyLarge": "bastille/heroes/mildura/skill13.png",
-			"large": "bastille/heroes/mildura/HPL004PY.png",
-			"small": "bastille/heroes/mildura/HPS004PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/mildura/skill32-13.png",
+			"specialtyLarge" : "bastille/heroes/mildura/skill13.png",
+			"large" : "bastille/heroes/mildura/HPL004PY.png",
+			"small" : "bastille/heroes/mildura/HPS004PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"cure"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "eagleEye"
+				"level" : "basic",
+				"skill" : "eagleEye"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"crystal": {
-					"subtype": "resource.crystal",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+		"specialty" : {
+			"bonuses" : {
+				"crystal" : {
+					"subtype" : "resource.crystal",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				}
 			}
 		}

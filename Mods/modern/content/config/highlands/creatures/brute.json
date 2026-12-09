@@ -1,6 +1,6 @@
 {
 	"bbrute" : {
-		"description": "Brutes meet danger head-on. Their fearlessness makes them reliable assault troops even in the face of terrifying enemies.",
+		"description" : "Brutes meet danger head-on. Their fearlessness makes them reliable assault troops even in the face of terrifying enemies.",
 		"name" : {
 			"plural" : "Brutes",
 			"singular" : "Brute"

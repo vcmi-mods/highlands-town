@@ -1,6 +1,6 @@
 {
 	"bjaveliner" : {
-		"description": "Mountain skirmishers hurl javelins at distant enemies and fight just as effectively in close combat. They support the shield line from behind.",
+		"description" : "Mountain skirmishers hurl javelins at distant enemies and fight just as effectively in close combat. They support the shield line from behind.",
 		"name" : {
 			"plural" : "Javeliners",
 			"singular" : "Javeliner"

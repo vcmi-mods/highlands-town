@@ -1,0 +1,20 @@
+{
+	"mod.name" : "Highlands",
+	"mod.description" : "Highlands and Bastille: five generations in one mod. Modern is enabled by default. Choose one mutually exclusive generation in the launcher. Bastille Original requires Iceland terrain.",
+	"mod.bastille.name" : "Bastille Original (1.11)",
+	"mod.bastille.description" : "Historical Bastille Original 1.11, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.classic.name" : "Highlands Classic (1.10)",
+	"mod.classic.description" : "Historical Highlands Classic 1.10, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.heritage.name" : "Highlands Heritage (2.27)",
+	"mod.heritage.description" : "Historical Highlands Heritage 2.27, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.modern.name" : "Highlands Modern",
+	"mod.modern.description" : "New town made by Ben Yan. New townscreen. Restored for VCMI 1.8. Standalone Runes; optional automatic Bulwark compatibility. Default generation. Selecting another generation disables this one.",
+	"mod.modern.bulwarkcompat.name" : "Bulwark rune compatibility",
+	"mod.modern.bulwarkcompat.description" : "Uses Bulwark Runes for Highlands rune spells when both factions are installed.",
+	"mod.modern.gamebalance.name" : "Game balance",
+	"mod.modern.gamebalance.description" : "Balance from Highlands faction.",
+	"mod.modern.gamebalance.heroes.name" : "Heroes",
+	"mod.modern.gamebalance.heroes.description" : "Change the HotA balance for Highlands faction.",
+	"mod.renaissance.name" : "Highlands Renaissance (2.10)",
+	"mod.renaissance.description" : "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation."
+}

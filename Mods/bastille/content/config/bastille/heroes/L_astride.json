@@ -1,55 +1,55 @@
 {
-	"lo_astride": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Astride",
-			"biography": "Astride (former name is Astra) was a sorceress in Enroth, she came to Vori simply because of the myterious covenant between sorceresses and dwarves. Although the covenant had became invalid recent years, she is still not willing to leave here. Maybe she is attracted by fire magic.",
-			"specialty": {
-				"description": "Casts Fire Ball with increased effect, based on hero level compared to the level of the target unit.",
-				"tooltip": "Spell bonus: Fire Ball",
-				"name": "Fire Ball"
+	"lo_astride" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Astride",
+			"biography" : "Astride (former name is Astra) was a sorceress in Enroth, she came to Vori simply because of the myterious covenant between sorceresses and dwarves. Although the covenant had became invalid recent years, she is still not willing to leave here. Maybe she is attracted by fire magic.",
+			"specialty" : {
+				"description" : "Casts Fire Ball with increased effect, based on hero level compared to the level of the target unit.",
+				"tooltip" : "Spell bonus: Fire Ball",
+				"name" : "Fire Ball"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/astride/skill32-12.png",
-			"specialtyLarge": "bastille/heroes/astride/skill12.png",
-			"large": "bastille/heroes/astride/HPL003PY.png",
-			"small": "bastille/heroes/astride/HPS003PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/astride/skill32-12.png",
+			"specialtyLarge" : "bastille/heroes/astride/skill12.png",
+			"large" : "bastille/heroes/astride/HPL003PY.png",
+			"small" : "bastille/heroes/astride/HPS003PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"fireball"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "wisdom"
+				"level" : "basic",
+				"skill" : "wisdom"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "fireball",
-			"spellScalingVal": 3
+		"specialty" : {
+			"spellScalingPercentage" : "fireball",
+			"spellScalingVal" : 3
 		}
 	}
 }

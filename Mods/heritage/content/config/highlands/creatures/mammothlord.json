@@ -1,49 +1,49 @@
 {
-	"bmammothlord": {
-		"description": "Patriarchs share the Thanes' teleportation and fire immunity. They can also weaken an enemy's protection against fire, preparing it for the army's fiery attacks.",
-		"name": {
-			"plural": "Patriarches",
-			"singular": "Patriarch"
+	"bmammothlord" : {
+		"description" : "Patriarchs share the Thanes' teleportation and fire immunity. They can also weaken an enemy's protection against fire, preparing it for the army's fiery attacks.",
+		"name" : {
+			"plural" : "Patriarches",
+			"singular" : "Patriarch"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"faction": "highlands",
-		"aiValue": 2033,
-		"attack": 16,
-		"cost": {
-			"gold": 1200
+		"faction" : "highlands",
+		"aiValue" : 2033,
+		"attack" : 16,
+		"cost" : {
+			"gold" : 1200
 		},
-		"damage": {
-			"max": 24,
-			"min": 18
+		"damage" : {
+			"max" : 24,
+			"min" : 18
 		},
-		"defense": 18,
-		"fightValue": 1756,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG6U.def",
-			"map": "highlands/map/creatures/AVWC161.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS161B",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL161B",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 18,
+		"fightValue" : 1756,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG6U.def",
+			"map" : "highlands/map/creatures/AVWC161.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS161B",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL161B",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "CPRZEAX.DEF",
-				"attackClimaxFrame": 16,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"missile" : {
+				"projectile" : "CPRZEAX.DEF",
+				"attackClimaxFrame" : 16,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -59,51 +59,51 @@
 				]
 			}
 		},
-		"growth": 2,
-		"hitPoints": 100,
-		"level": 6,
-		"sound": {
-			"attack": "GOGGATTK.wav",
-			"defend": "highlands/FG6DFND.wav",
-			"killed": "highlands/FG6KILL.wav",
-			"shoot": "highlands/FG6SHOT.wav",
-			"move": "highlands/FG6MOVE.wav",
-			"startMoving": "FELMATTK.wav",
-			"endMoving": "FELMATTK.wav",
-			"wince": "highlands/FG6WNCE.wav"
+		"growth" : 2,
+		"hitPoints" : 100,
+		"level" : 6,
+		"sound" : {
+			"attack" : "GOGGATTK.wav",
+			"defend" : "highlands/FG6DFND.wav",
+			"killed" : "highlands/FG6KILL.wav",
+			"shoot" : "highlands/FG6SHOT.wav",
+			"move" : "highlands/FG6MOVE.wav",
+			"startMoving" : "FELMATTK.wav",
+			"endMoving" : "FELMATTK.wav",
+			"wince" : "highlands/FG6WNCE.wav"
 		},
-		"speed": 10,
-		"abilities": {
-			"FLYING_ARMY": {
-				"type": "FLYING",
-				"subtype": "movementTeleporting"
+		"speed" : 10,
+		"abilities" : {
+			"FLYING_ARMY" : {
+				"type" : "FLYING",
+				"subtype" : "movementTeleporting"
 			},
-			"immuneToFire": {
-				"type": "SPELL_SCHOOL_IMMUNITY",
-				"subtype": "fire"
+			"immuneToFire" : {
+				"type" : "SPELL_SCHOOL_IMMUNITY",
+				"subtype" : "fire"
 			},
-			"summons40HP": {
-				"type": "SPECIFIC_SPELL_POWER",
-				"subtype": "fireVulnerability",
-				"val": 25
+			"summons40HP" : {
+				"type" : "SPECIFIC_SPELL_POWER",
+				"subtype" : "fireVulnerability",
+				"val" : 25
 			},
-			"resurrects": {
-				"type": "SPELLCASTER",
-				"subtype": "fireVulnerability",
-				"val": 0
+			"resurrects" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "fireVulnerability",
+				"val" : 0
 			},
-			"castsAmount": {
-				"type": "CASTS",
-				"val": 1
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -117,11 +117,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					2,
@@ -135,11 +135,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -153,11 +153,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					2,
@@ -171,10 +171,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -188,11 +188,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -206,10 +206,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

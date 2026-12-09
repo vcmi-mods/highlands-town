@@ -1,47 +1,47 @@
 {
-	"d_austin": {
-		"class": "bwarlord",
-		"female": false,
-		"texts": {
-			"name": "Austin",
-			"biography": "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
-			"specialty": {
-				"description": "{Ballista}\r\n\r\nIncreases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded up).",
-				"tooltip": "Creature bonus: Ballista",
-				"name": "Ballista"
+	"d_austin" : {
+		"class" : "bwarlord",
+		"female" : false,
+		"texts" : {
+			"name" : "Austin",
+			"biography" : "Austin is interested in the research of ballista. He likes learning the mechnical principles and use it into practice. That makes him skilled in artillery.",
+			"specialty" : {
+				"description" : "{Ballista}\r\n\r\nIncreases the Attack and Defense skills of any Ballista by 5% for every 4 levels (rounded up).",
+				"tooltip" : "Creature bonus: Ballista",
+				"name" : "Ballista"
 			}
 		},
-		"images": {
-			"specialtySmall": "highlands/heroes/austin/skill32-4.png",
-			"specialtyLarge": "highlands/heroes/austin/skill4.png",
-			"large": "highlands/heroes/austin/HPL003DW.png",
-			"small": "highlands/heroes/austin/HPS003DW.png"
+		"images" : {
+			"specialtySmall" : "highlands/heroes/austin/skill32-4.png",
+			"specialtyLarge" : "highlands/heroes/austin/skill4.png",
+			"large" : "highlands/heroes/austin/HPL003DW.png",
+			"small" : "highlands/heroes/austin/HPS003DW.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "bdefender",
-				"max": 30,
-				"min": 20
+				"creature" : "bdefender",
+				"max" : 30,
+				"min" : 20
 			},
 			{
-				"creature": "bjaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bjaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bbrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bbrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "artillery"
+				"level" : "advanced",
+				"skill" : "artillery"
 			}
 		],
-		"specialty": {
-			"creature": "ballista"
+		"specialty" : {
+			"creature" : "ballista"
 		}
 	}
 }

@@ -1,6 +1,6 @@
 {
 	"dwarftank" : {
-		"description": "The Armored Cannon fires explosive projectiles that can strike neighbouring enemies. With Artillery, its reinforced armour limits damage from an individual physical or magical hit to 40% of its maximum health.",
+		"description" : "The Armored Cannon fires explosive projectiles that can strike neighbouring enemies. With Artillery, its reinforced armour limits damage from an individual physical or magical hit to 40% of its maximum health.",
 		"name" : {
 			"plural" : "Armored Cannons",
 			"singular" : "Armored Cannon"

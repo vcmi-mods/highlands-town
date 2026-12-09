@@ -1,67 +1,67 @@
 {
-	"bmountainguard": {
-		"description": "Veteran guards form a resilient wall of steel. They reduce incoming damage and gain extra defence when taking a defensive stance.",
-		"name": {
-			"plural": "Mountain Guards",
-			"singular": "Mountain Guard"
+	"bmountainguard" : {
+		"description" : "Veteran guards form a resilient wall of steel. They reduce incoming damage and gain extra defence when taking a defensive stance.",
+		"name" : {
+			"plural" : "Mountain Guards",
+			"singular" : "Mountain Guard"
 		},
-		"advMapAmount": {
-			"max": 30,
-			"min": 20
+		"advMapAmount" : {
+			"max" : 30,
+			"min" : 20
 		},
-		"faction": "bastille",
-		"aiValue": 115,
-		"attack": 4,
-		"cost": {
-			"gold": 65
+		"faction" : "bastille",
+		"aiValue" : 115,
+		"attack" : 4,
+		"cost" : {
+			"gold" : 65
 		},
-		"damage": {
-			"max": 3,
-			"min": 1
+		"damage" : {
+			"max" : 3,
+			"min" : 1
 		},
-		"defense": 7,
-		"fightValue": 123,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG1U.def",
-			"map": "bastille/map/creatures/AVWC151.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPrS151B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPrL151B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 7,
+		"fightValue" : 123,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG1U.def",
+			"map" : "bastille/map/creatures/AVWC151.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPrS151B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPrL151B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 14,
-		"hitPoints": 10,
-		"horde": 6,
-		"level": 1,
-		"sound": {
-			"attack": "bastille/FG1UATTK.wav",
-			"defend": "bastille/FG1UDFND.wav",
-			"killed": "bastille/FG1UKILL.wav",
-			"move": "bastille/FG1UMOVE.wav",
-			"wince": "bastille/FG1UWNCE.wav"
+		"growth" : 14,
+		"hitPoints" : 10,
+		"horde" : 6,
+		"level" : 1,
+		"sound" : {
+			"attack" : "bastille/FG1UATTK.wav",
+			"defend" : "bastille/FG1UDFND.wav",
+			"killed" : "bastille/FG1UKILL.wav",
+			"move" : "bastille/FG1UMOVE.wav",
+			"wince" : "bastille/FG1UWNCE.wav"
 		},
-		"abilities": {
-			"damageReduction": {
-				"type": "GENERAL_DAMAGE_REDUCTION",
-				"val": 15
+		"abilities" : {
+			"damageReduction" : {
+				"type" : "GENERAL_DAMAGE_REDUCTION",
+				"val" : 15
 			},
-			"defenseStance": {
-				"type": "DEFENSIVE_STANCE",
-				"val": 2
+			"defenseStance" : {
+				"type" : "DEFENSIVE_STANCE",
+				"val" : 2
 			}
 		},
-		"speed": 5,
-		"stackExperience": [
+		"speed" : 5,
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -75,11 +75,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -93,11 +93,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -111,11 +111,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -129,10 +129,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -146,11 +146,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -164,10 +164,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

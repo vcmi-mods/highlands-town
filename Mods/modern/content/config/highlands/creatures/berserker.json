@@ -1,80 +1,80 @@
 {
-	"bberserker": {
-		"description": "Berserkers strike twice and know no fear. They can invoke their battle frenzy deliberately, sacrificing defence to increase attack power.",
-		"name": {
-			"plural": "Berserkers",
-			"singular": "Berserker"
+	"bberserker" : {
+		"description" : "Berserkers strike twice and know no fear. They can invoke their battle frenzy deliberately, sacrificing defence to increase attack power.",
+		"name" : {
+			"plural" : "Berserkers",
+			"singular" : "Berserker"
 		},
-		"advMapAmount": {
-			"max": 20,
-			"min": 12
+		"advMapAmount" : {
+			"max" : 20,
+			"min" : 12
 		},
-		"faction": "highlands",
-		"aiValue": 463,
-		"attack": 9,
-		"cost": {
-			"gold": 240
+		"faction" : "highlands",
+		"aiValue" : 463,
+		"attack" : 9,
+		"cost" : {
+			"gold" : 240
 		},
-		"damage": {
-			"max": 6,
-			"min": 4
+		"damage" : {
+			"max" : 6,
+			"min" : 4
 		},
-		"defense": 5,
-		"fightValue": 454,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG3U.def",
-			"map": "highlands/map/creatures/AVWC155.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS155B",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL155B",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 5,
+		"fightValue" : 454,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG3U.def",
+			"map" : "highlands/map/creatures/AVWC155.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS155B",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL155B",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 6,
-		"horde": 3,
-		"hitPoints": 25,
-		"level": 3,
-		"sound": {
-			"attack": "highlands/FG3UATTK.wav",
-			"defend": "highlands/FG3UDFND.wav",
-			"killed": "highlands/FG3UKILL.wav",
-			"move": "highlands/FG3UMOVE.wav",
-			"wince": "highlands/FG3UWNCE.wav"
+		"growth" : 6,
+		"horde" : 3,
+		"hitPoints" : 25,
+		"level" : 3,
+		"sound" : {
+			"attack" : "highlands/FG3UATTK.wav",
+			"defend" : "highlands/FG3UDFND.wav",
+			"killed" : "highlands/FG3UKILL.wav",
+			"move" : "highlands/FG3UMOVE.wav",
+			"wince" : "highlands/FG3UWNCE.wav"
 		},
-		"speed": 7,
-		"abilities": {
-			"fearless": {
-				"type": "FEARFUL",
-				"valueType": "INDEPENDENT_MIN",
-				"val": 0,
-				"description": "{Fearless}\nImmune to Fear ability",
-				"icon": "highlands/icons/bonusIcons/e_fearl.png"
+		"speed" : 7,
+		"abilities" : {
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "INDEPENDENT_MIN",
+				"val" : 0,
+				"description" : "{Fearless}\nImmune to Fear ability",
+				"icon" : "highlands/icons/bonusIcons/e_fearl.png"
 			},
-			"castsCount": {
-				"type": "CASTS",
-				"val": 2
+			"castsCount" : {
+				"type" : "CASTS",
+				"val" : 2
 			},
-			"barbarity": {
-				"type": "SPELLCASTER",
-				"subtype": "barbarity",
-				"val": 0,
-				"icon": "highlands/icons/bonusIcons/frenzy0.png"
+			"barbarity" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "barbarity",
+				"val" : 0,
+				"icon" : "highlands/icons/bonusIcons/frenzy0.png"
 			},
-			"extraAttack": {
-				"type": "ADDITIONAL_ATTACK",
-				"val": 1
+			"extraAttack" : {
+				"type" : "ADDITIONAL_ATTACK",
+				"val" : 1
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -88,11 +88,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					2,
@@ -106,11 +106,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -124,10 +124,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -141,16 +141,16 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "BATTLE_EVENT_TRIGGER",
-					"subtype": "enchanted",
-					"val": 0,
-					"addInfo": {
-						"spell": "frenzy",
-						"massive": false
+				"bonus" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "enchanted",
+					"val" : 0,
+					"addInfo" : {
+						"spell" : "frenzy",
+						"massive" : false
 					}
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -164,10 +164,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

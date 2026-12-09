@@ -1,60 +1,60 @@
 {
-	"bdefender": {
-		"description": "Defenders hold the mountain passes with shield and steel. Their place is in the front line, protecting the troops behind them.",
-		"name": {
-			"plural": "Defenders",
-			"singular": "Defender"
+	"bdefender" : {
+		"description" : "Defenders hold the mountain passes with shield and steel. Their place is in the front line, protecting the troops behind them.",
+		"name" : {
+			"plural" : "Defenders",
+			"singular" : "Defender"
 		},
-		"advMapAmount": {
-			"max": 50,
-			"min": 20
+		"advMapAmount" : {
+			"max" : 50,
+			"min" : 20
 		},
-		"faction": "bastille",
-		"aiValue": 99,
-		"attack": 2,
-		"cost": {
-			"gold": 40
+		"faction" : "bastille",
+		"aiValue" : 99,
+		"attack" : 2,
+		"cost" : {
+			"gold" : 40
 		},
-		"damage": {
-			"max": 3,
-			"min": 1
+		"damage" : {
+			"max" : 3,
+			"min" : 1
 		},
-		"defense": 5,
-		"fightValue": 109,
-		"graphics": {
-			"animation": "bastille/battle/creatures/CFG1.def",
-			"map": "bastille/map/creatures/AVWC150.def",
-			"iconSmall": "bastille/iconsSmall/creatures/CPRS150B.png",
-			"iconLarge": "bastille/iconsBig/creatures/CPRL150B.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"defense" : 5,
+		"fightValue" : 109,
+		"graphics" : {
+			"animation" : "bastille/battle/creatures/CFG1.def",
+			"map" : "bastille/map/creatures/AVWC150.def",
+			"iconSmall" : "bastille/iconsSmall/creatures/CPRS150B.png",
+			"iconLarge" : "bastille/iconsBig/creatures/CPRL150B.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"growth": 14,
-		"hitPoints": 8,
-		"horde": 6,
-		"level": 1,
-		"upgrades": [
+		"growth" : 14,
+		"hitPoints" : 8,
+		"horde" : 6,
+		"level" : 1,
+		"upgrades" : [
 			"bmountainguard"
 		],
-		"sound": {
-			"attack": "bastille/FG1ATTK.wav",
-			"defend": "bastille/FG1DFND.wav",
-			"killed": "bastille/FG1KILL.wav",
-			"move": "bastille/FG1MOVE.wav",
-			"wince": "bastille/FG1WNCE.wav"
+		"sound" : {
+			"attack" : "bastille/FG1ATTK.wav",
+			"defend" : "bastille/FG1DFND.wav",
+			"killed" : "bastille/FG1KILL.wav",
+			"move" : "bastille/FG1MOVE.wav",
+			"wince" : "bastille/FG1WNCE.wav"
 		},
-		"speed": 4,
-		"stackExperience": [
+		"speed" : 4,
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -68,11 +68,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -86,11 +86,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -104,11 +104,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -122,10 +122,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -139,11 +139,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -157,10 +157,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

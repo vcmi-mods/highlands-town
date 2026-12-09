@@ -1,55 +1,55 @@
 {
-	"jo_barbara": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Barbara",
-			"biography": "Since her request for dancing was rejected in a party, Barbara started to know the inherent gap between human and dwarves. She desperated to integrate with human but finally she found it is impossible. Thus, she had to anchor her hope on magic, and then became a sorceress. ",
-			"specialty": {
-				"description": "Receives a 5% per level bonus to Intelligence skill percentage.",
-				"tooltip": "Skill bonus: Intelligence",
-				"name": "Intelligence"
+	"jo_barbara" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Barbara",
+			"biography" : "Since her request for dancing was rejected in a party, Barbara started to know the inherent gap between human and dwarves. She desperated to integrate with human but finally she found it is impossible. Thus, she had to anchor her hope on magic, and then became a sorceress. ",
+			"specialty" : {
+				"description" : "Receives a 5% per level bonus to Intelligence skill percentage.",
+				"tooltip" : "Skill bonus: Intelligence",
+				"name" : "Intelligence"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/barbara/skill32-10.png",
-			"specialtyLarge": "bastille/heroes/barbara/skill10.png",
-			"large": "bastille/heroes/barbara/HPL001PY.png",
-			"small": "bastille/heroes/barbara/HPS001PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/barbara/skill32-10.png",
+			"specialtyLarge" : "bastille/heroes/barbara/skill10.png",
+			"large" : "bastille/heroes/barbara/HPL001PY.png",
+			"small" : "bastille/heroes/barbara/HPS001PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"protectFire"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "intelligence"
+				"level" : "basic",
+				"skill" : "intelligence"
 			}
 		],
-		"specialty": {
-			"secondary": "intelligence",
-			"stepSize": 5
+		"specialty" : {
+			"secondary" : "intelligence",
+			"stepSize" : 5
 		}
 	}
 }

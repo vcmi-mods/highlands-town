@@ -1,20 +1,20 @@
 {
-	"name": "Bulwark rune compatibility",
-	"description": "Uses Bulwark Runes for Highlands rune spells when both factions are installed.",
-	"author": "Highlands Legacy QA; original Highlands by Ben Yan",
-	"version": "0.1",
-	"modType": "Compatibility",
-	"depends": [
+	"name" : "Bulwark rune compatibility",
+	"description" : "Uses Bulwark Runes for Highlands rune spells when both factions are installed.",
+	"author" : "Highlands Legacy QA; original Highlands by Ben Yan",
+	"version" : "0.1",
+	"modType" : "Compatibility",
+	"depends" : [
 		"highlands-town.modern",
 		"hota.bulwark"
 	],
-	"compatibility": {
-		"min": "1.8.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"skills": [
+	"skills" : [
 		"config/runes.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/classes.json"
 	]
 }

@@ -1,50 +1,50 @@
 {
-	"amazonHigh": {
-		"description": "Amazons are formidable ranged warriors who fight without a melee penalty. Their enchantment can bestow Bless on allied troops.",
-		"name": {
-			"plural": "Amazons",
-			"singular": "Amazon"
+	"amazonHigh" : {
+		"description" : "Amazons are formidable ranged warriors who fight without a melee penalty. Their enchantment can bestow Bless on allied troops.",
+		"name" : {
+			"plural" : "Amazons",
+			"singular" : "Amazon"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 4
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 4
 		},
-		"faction": "highlands",
-		"aiValue": 6216,
-		"attack": 19,
-		"cost": {
-			"gold": 2400,
-			"gems": 1
+		"faction" : "highlands",
+		"aiValue" : 6216,
+		"attack" : 19,
+		"cost" : {
+			"gold" : 2400,
+			"gems" : 1
 		},
-		"damage": {
-			"max": 40,
-			"min": 30
+		"damage" : {
+			"max" : 40,
+			"min" : 30
 		},
-		"defense": 20,
-		"fightValue": 4952,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG8.def",
-			"map": "highlands/map/creatures/AVWCFG8.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPRSex01.png",
-			"iconLarge": "highlands/iconsBig/creatures/CPRLex01.png",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.25,
-				"attack": 1,
-				"idle": 10
+		"defense" : 20,
+		"fightValue" : 4952,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG8.def",
+			"map" : "highlands/map/creatures/AVWCFG8.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPRSex01.png",
+			"iconLarge" : "highlands/iconsBig/creatures/CPRLex01.png",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.25,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "PPLIZAX.DEF",
-				"attackClimaxFrame": 9,
-				"offset": {
-					"upperX": 38,
-					"upperY": -65,
-					"middleX": 36,
-					"middleY": -59,
-					"lowerX": 21,
-					"lowerY": -50
+			"missile" : {
+				"projectile" : "PPLIZAX.DEF",
+				"attackClimaxFrame" : 9,
+				"offset" : {
+					"upperX" : 38,
+					"upperY" : -65,
+					"middleX" : 36,
+					"middleY" : -59,
+					"lowerX" : 21,
+					"lowerY" : -50
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -60,52 +60,52 @@
 				]
 			}
 		},
-		"growth": 1,
-		"hitPoints": 160,
-		"level": 7,
-		"shots": 3,
-		"sound": {
-			"attack": "highlands/CFG8ATTK.wav",
-			"defend": "highlands/CFG8DFND.wav",
-			"killed": "BLESS",
-			"shoot": "highlands/CFG8SHOT.wav",
-			"move": "highlands/CFG8MOVE.wav",
-			"wince": "highlands/CFG8WNCE.wav"
+		"growth" : 1,
+		"hitPoints" : 160,
+		"level" : 7,
+		"shots" : 3,
+		"sound" : {
+			"attack" : "highlands/CFG8ATTK.wav",
+			"defend" : "highlands/CFG8DFND.wav",
+			"killed" : "BLESS",
+			"shoot" : "highlands/CFG8SHOT.wav",
+			"move" : "highlands/CFG8MOVE.wav",
+			"wince" : "highlands/CFG8WNCE.wav"
 		},
-		"speed": 7,
-		"upgrades": [
+		"speed" : 7,
+		"upgrades" : [
 			"valkyrieHigh"
 		],
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"casts": {
-				"type": "CASTS",
-				"val": 1
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 1
 			},
-			"castsBless": {
-				"type": "ENCHANTER",
-				"subtype": "spell.bless",
-				"val": 3,
-				"addInfo": 3
+			"castsBless" : {
+				"type" : "ENCHANTER",
+				"subtype" : "spell.bless",
+				"val" : 3,
+				"addInfo" : 3
 			},
-			"basicSlayer": {
-				"type": "KING",
-				"val": 1,
-				"valueType": "ADDITIVE_VALUE"
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 1,
+				"valueType" : "ADDITIVE_VALUE"
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -119,11 +119,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					1,
 					1,
@@ -137,11 +137,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMax",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMax",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					1,
 					1,
@@ -155,11 +155,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageMin",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageMin",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					1,
@@ -173,10 +173,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -190,11 +190,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"valueType": "PERCENT_TO_BASE",
-					"type": "STACK_HEALTH"
+				"bonus" : {
+					"valueType" : "PERCENT_TO_BASE",
+					"type" : "STACK_HEALTH"
 				},
-				"values": [
+				"values" : [
 					5,
 					10,
 					15,
@@ -208,10 +208,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "MAGIC_RESISTANCE"
+				"bonus" : {
+					"type" : "MAGIC_RESISTANCE"
 				},
-				"values": [
+				"values" : [
 					2,
 					4,
 					6,

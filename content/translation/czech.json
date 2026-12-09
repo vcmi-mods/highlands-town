@@ -1,0 +1,11 @@
+{
+	"mod.name": "Vrchovina",
+	"mod.heritage.name": "Vrchovina Heritage (2.27)",
+	"mod.heritage.description": "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a moc ohně i ledu.",
+	"mod.modern.name": "Vrchovina Modern",
+	"mod.modern.description": "Vrchovina je město ukryté v nehostinných horách a ledových pláních, kde trpasličí klany a válečníci přežívají díky nezdolné síle a magii run. Jejich společnost ctí čest, odvahu a neochvějnou vůli vzdorovat každé hrozbě.<br/><br/>Jeho armádu tvoří <b>obránci</b>, <b>oštěpaři</b>, <b>hrubiáni</b>, <b>sokoli</b>, <b>gladiátoři</b> a mocní <b>thanové</b>, posílení ohnivými a magmatickými <b>draky</b>, odvážnými <b>amazonkami</b> a <b>valkýrami</b>.<br/><br/>Vrchovina se specializuje na houževnatou obranu, runová kouzla a moc ohně i ledu. Díky tomu dokáže její armáda využít sílu hor a živlů proti nepřátelům.<br/><br/>Je to frakce pro hráče, kteří preferují nezdolnou sílu, odolnost a mocnou runovou magii.",
+	"mod.modern.gamebalance.name": "Vyvážení hry",
+	"mod.modern.gamebalance.description": "Zůstatek z frakce Vysočiny.",
+	"mod.modern.gamebalance.heroes.name": "Hrdinové",
+	"mod.modern.gamebalance.heroes.description": "Změňte vyváženost HotA pro frakci Highlands."
+}

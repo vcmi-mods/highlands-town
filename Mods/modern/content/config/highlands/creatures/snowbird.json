@@ -1,6 +1,6 @@
 {
 	"bsnowbird" : {
-		"description": "Falcons navigate the winds above snowy peaks. Their flight lets them cross obstacles and reach exposed enemies behind the front line.",
+		"description" : "Falcons navigate the winds above snowy peaks. Their flight lets them cross obstacles and reach exposed enemies behind the front line.",
 		"name" : {
 			"plural" : "Snow Falcons",
 			"singular" : "Snow Falcon"

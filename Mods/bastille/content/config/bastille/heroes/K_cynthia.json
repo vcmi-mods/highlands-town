@@ -1,55 +1,55 @@
 {
-	"ko_cynthia": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Cynthia",
-			"biography": "Cynthia believes that she should be a fairy, instead of a dwarf. Before she backed to her hometown, she had lived in Avlee with sprites for a long time. Everyone who know her suppose that she looks like a true fairy, except without a pair of wings. ",
-			"specialty": {
-				"description": "Casts Ice Bolt with increased effect, based on hero level compared to the level of the target unit.",
-				"tooltip": "Spell bonus: Ice Bolt",
-				"name": "Ice Bolt"
+	"ko_cynthia" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Cynthia",
+			"biography" : "Cynthia believes that she should be a fairy, instead of a dwarf. Before she backed to her hometown, she had lived in Avlee with sprites for a long time. Everyone who know her suppose that she looks like a true fairy, except without a pair of wings. ",
+			"specialty" : {
+				"description" : "Casts Ice Bolt with increased effect, based on hero level compared to the level of the target unit.",
+				"tooltip" : "Spell bonus: Ice Bolt",
+				"name" : "Ice Bolt"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/cynthia/skill32-11.png",
-			"specialtyLarge": "bastille/heroes/cynthia/skill11.png",
-			"large": "bastille/heroes/cynthia/HPL002PY.png",
-			"small": "bastille/heroes/cynthia/HPS002PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/cynthia/skill32-11.png",
+			"specialtyLarge" : "bastille/heroes/cynthia/skill11.png",
+			"large" : "bastille/heroes/cynthia/HPL002PY.png",
+			"small" : "bastille/heroes/cynthia/HPS002PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"iceBolt"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "fireMagic"
+				"level" : "basic",
+				"skill" : "fireMagic"
 			},
 			{
-				"level": "basic",
-				"skill": "waterMagic"
+				"level" : "basic",
+				"skill" : "waterMagic"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "iceBolt",
-			"spellScalingVal": 3
+		"specialty" : {
+			"spellScalingPercentage" : "iceBolt",
+			"spellScalingVal" : 3
 		}
 	}
 }

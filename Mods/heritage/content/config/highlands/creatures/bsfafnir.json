@@ -1,144 +1,144 @@
 {
-	"bsfafnir": {
-		"description": "Fire Dragons are nonliving beings of flame, immune to fire spells but vulnerable to Ice Bolt and Frost Ring. Their breath may scatter burning obstacles across the battlefield.",
-		"name": {
-			"plural": "Fire Dragons",
-			"singular": "Fire Dragon"
+	"bsfafnir" : {
+		"description" : "Fire Dragons are nonliving beings of flame, immune to fire spells but vulnerable to Ice Bolt and Frost Ring. Their breath may scatter burning obstacles across the battlefield.",
+		"name" : {
+			"plural" : "Fire Dragons",
+			"singular" : "Fire Dragon"
 		},
-		"advMapAmount": {
-			"max": 10,
-			"min": 5
+		"advMapAmount" : {
+			"max" : 10,
+			"min" : 5
 		},
-		"faction": "highlands",
-		"aiValue": 3716,
-		"attack": 16,
-		"cost": {
-			"gold": 2000
+		"faction" : "highlands",
+		"aiValue" : 3716,
+		"attack" : 16,
+		"cost" : {
+			"gold" : 2000
 		},
-		"damage": {
-			"max": 40,
-			"min": 25
+		"damage" : {
+			"max" : 40,
+			"min" : 25
 		},
-		"defense": 18,
-		"fightValue": 3552,
-		"graphics": {
-			"animation": "highlands/battle/creatures/CFG7.def",
-			"map": "highlands/map/creatures/AVWC162.def",
-			"iconSmall": "highlands/iconsSmall/creatures/CPrS162B",
-			"iconLarge": "highlands/iconsBig/creatures/CPrL162B",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1.5,
-				"attack": 1,
-				"idle": 10
+		"defense" : 18,
+		"fightValue" : 3552,
+		"graphics" : {
+			"animation" : "highlands/battle/creatures/CFG7.def",
+			"map" : "highlands/map/creatures/AVWC162.def",
+			"iconSmall" : "highlands/iconsSmall/creatures/CPrS162B",
+			"iconLarge" : "highlands/iconsBig/creatures/CPrL162B",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1.5,
+				"attack" : 1,
+				"idle" : 10
 			}
 		},
-		"doubleWide": true,
-		"growth": 1,
-		"hitPoints": 175,
-		"level": 7,
-		"upgrades": [
+		"doubleWide" : true,
+		"growth" : 1,
+		"hitPoints" : 175,
+		"level" : 7,
+		"upgrades" : [
 			"demonicfafnir"
 		],
-		"sound": {
-			"attack": "highlands/FG7ATTK.wav",
-			"defend": "highlands/FG7DFND.wav",
-			"killed": "MAGMKILL.wav",
-			"move": "MAGMMOVE.wav",
-			"wince": "highlands/FG7WNCE.wav"
+		"sound" : {
+			"attack" : "highlands/FG7ATTK.wav",
+			"defend" : "highlands/FG7DFND.wav",
+			"killed" : "MAGMKILL.wav",
+			"move" : "MAGMMOVE.wav",
+			"wince" : "highlands/FG7WNCE.wav"
 		},
-		"speed": 5,
-		"abilities": {
-			"nonLiving": {
-				"type": "NON_LIVING"
+		"speed" : 5,
+		"abilities" : {
+			"nonLiving" : {
+				"type" : "NON_LIVING"
 			},
-			"immuneToMind": {
-				"type": "MIND_IMMUNITY"
+			"immuneToMind" : {
+				"type" : "MIND_IMMUNITY"
 			},
-			"basicSlayer": {
-				"type": "KING",
-				"val": 0
+			"basicSlayer" : {
+				"type" : "KING",
+				"val" : 0
 			},
-			"fireBreath": {
-				"type": "TWO_HEX_ATTACK_BREATH"
+			"fireBreath" : {
+				"type" : "TWO_HEX_ATTACK_BREATH"
 			},
-			"disintegrate": {
-				"type": "DISINTEGRATE"
+			"disintegrate" : {
+				"type" : "DISINTEGRATE"
 			},
-			"immuneToFire": {
-				"subtype": "fire",
-				"type": "SPELL_SCHOOL_IMMUNITY"
+			"immuneToFire" : {
+				"subtype" : "fire",
+				"type" : "SPELL_SCHOOL_IMMUNITY"
 			},
-			"castLiquidFlame": {
-				"type": "SPELL_AFTER_ATTACK",
-				"subtype": "liquidFlame",
-				"val": 50
+			"castLiquidFlame" : {
+				"type" : "SPELL_AFTER_ATTACK",
+				"subtype" : "liquidFlame",
+				"val" : 50
 			},
-			"castLiquidFlameStrength": {
-				"type": "CREATURE_SPELL_POWER",
-				"val": 100
+			"castLiquidFlameStrength" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
 			},
-			"waterWeaken1": {
-				"type": "MORE_DAMAGE_FROM_SPELL",
-				"val": 100,
-				"subtype": "iceBolt",
-				"hidden": true
+			"waterWeaken1" : {
+				"type" : "MORE_DAMAGE_FROM_SPELL",
+				"val" : 100,
+				"subtype" : "iceBolt",
+				"hidden" : true
 			},
-			"waterWeaken2": {
-				"type": "MORE_DAMAGE_FROM_SPELL",
-				"val": 100,
-				"subtype": "frostRing",
-				"description": "{Water damege vulnerable}\nIce Bolt and Frost Ring do +100% more damage",
-				"icon": "highlands/icons/bonusIcons/eradicate.png"
+			"waterWeaken2" : {
+				"type" : "MORE_DAMAGE_FROM_SPELL",
+				"val" : 100,
+				"subtype" : "frostRing",
+				"description" : "{Water damege vulnerable}\nIce Bolt and Frost Ring do +100% more damage",
+				"icon" : "highlands/icons/bonusIcons/eradicate.png"
 			},
-			"attackInLava": {
-				"type": "PRIMARY_SKILL",
-				"subtype": "attack",
-				"val": 1,
-				"limiters": [
+			"attackInLava" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "attack",
+				"val" : 1,
+				"limiters" : [
 					{
-						"type": "CREATURE_TERRAIN_LIMITER",
-						"terrain": "lava"
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "lava"
 					}
 				],
-				"description": "{Lava Lord}\nAt lava terrain attack, defence and speed is increased by one",
-				"icon": "highlands/icons/bonusIcons/placeholder.png"
+				"description" : "{Lava Lord}\nAt lava terrain attack, defence and speed is increased by one",
+				"icon" : "highlands/icons/bonusIcons/placeholder.png"
 			},
-			"defenceInLava": {
-				"type": "PRIMARY_SKILL",
-				"subtype": "defence",
-				"val": 1,
-				"limiters": [
+			"defenceInLava" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "defence",
+				"val" : 1,
+				"limiters" : [
 					{
-						"type": "CREATURE_TERRAIN_LIMITER",
-						"terrain": "lava"
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "lava"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			},
-			"speedInLava": {
-				"type": "STACKS_SPEED",
-				"val": 1,
-				"limiters": [
+			"speedInLava" : {
+				"type" : "STACKS_SPEED",
+				"val" : 1,
+				"limiters" : [
 					{
-						"type": "CREATURE_TERRAIN_LIMITER",
-						"terrain": "lava"
+						"type" : "CREATURE_TERRAIN_LIMITER",
+						"terrain" : "lava"
 					}
 				],
-				"hidden": true
+				"hidden" : true
 			},
-			"dragonSkeleton": {
-				"type": "SKELETON_TRANSFORMER_TARGET",
-				"subtype": "boneDragon"
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
 			}
 		},
-		"stackExperience": [
+		"stackExperience" : [
 			{
-				"bonus": {
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -152,11 +152,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL"
+				"bonus" : {
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -170,11 +170,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"subtype": "creatureDamageBoth",
-					"type": "CREATURE_DAMAGE"
+				"bonus" : {
+					"subtype" : "creatureDamageBoth",
+					"type" : "CREATURE_DAMAGE"
 				},
-				"values": [
+				"values" : [
 					1,
 					2,
 					3,
@@ -188,10 +188,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "STACKS_SPEED"
+				"bonus" : {
+					"type" : "STACKS_SPEED"
 				},
-				"values": [
+				"values" : [
 					0,
 					0,
 					0,
@@ -205,11 +205,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "boneDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "boneDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -223,11 +223,11 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "HATE",
-					"subtype": "ghostDragon"
+				"bonus" : {
+					"type" : "HATE",
+					"subtype" : "ghostDragon"
 				},
-				"values": [
+				"values" : [
 					70,
 					90,
 					110,
@@ -241,12 +241,12 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "FEARFUL",
-					"valueType": "INDEPENDENT_MIN",
-					"val": 0
+				"bonus" : {
+					"type" : "FEARFUL",
+					"valueType" : "INDEPENDENT_MIN",
+					"val" : 0
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,
@@ -260,10 +260,10 @@
 				]
 			},
 			{
-				"bonus": {
-					"type": "RECEPTIVE"
+				"bonus" : {
+					"type" : "RECEPTIVE"
 				},
-				"values": [
+				"values" : [
 					false,
 					false,
 					false,

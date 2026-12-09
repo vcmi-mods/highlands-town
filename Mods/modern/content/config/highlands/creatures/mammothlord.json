@@ -1,6 +1,6 @@
 {
 	"bmammothlord" : {
-		"description": "Patriarchs share the Thanes' teleportation and fire immunity. They can also weaken an enemy's protection against fire, preparing it for the army's fiery attacks.",
+		"description" : "Patriarchs share the Thanes' teleportation and fire immunity. They can also weaken an enemy's protection against fire, preparing it for the army's fiery attacks.",
 		"name" : {
 			"plural" : "Patriarches",
 			"singular" : "Patriarch"

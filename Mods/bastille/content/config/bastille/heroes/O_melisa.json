@@ -1,51 +1,51 @@
 {
-	"oo_melisa": {
-		"class": "bopyromancer",
-		"female": true,
-		"texts": {
-			"name": "Melisa",
-			"biography": "Melisa claims that she was the only surviour of a catastrophe. She used to experience a deadly volcanic eruption in Kreegan when she was young. After that, she started to learn fire magic, and hope she can make the devastation once again, by using her own ability. ",
-			"specialty": {
-				"description": "Casts Fire Shield with increased effect, based on hero level compared to the level of the target unit. Maximum reflection: 100%.",
-				"tooltip": "Spell bonus: Fire Shield",
-				"name": "Fire Shield"
+	"oo_melisa" : {
+		"class" : "bopyromancer",
+		"female" : true,
+		"texts" : {
+			"name" : "Melisa",
+			"biography" : "Melisa claims that she was the only surviour of a catastrophe. She used to experience a deadly volcanic eruption in Kreegan when she was young. After that, she started to learn fire magic, and hope she can make the devastation once again, by using her own ability. ",
+			"specialty" : {
+				"description" : "Casts Fire Shield with increased effect, based on hero level compared to the level of the target unit. Maximum reflection: 100%.",
+				"tooltip" : "Spell bonus: Fire Shield",
+				"name" : "Fire Shield"
 			}
 		},
-		"images": {
-			"specialtySmall": "bastille/heroes/melisa/skill32-15.png",
-			"specialtyLarge": "bastille/heroes/melisa/skill15.png",
-			"large": "bastille/heroes/melisa/HPL006PY.png",
-			"small": "bastille/heroes/melisa/HPS006PY.png"
+		"images" : {
+			"specialtySmall" : "bastille/heroes/melisa/skill32-15.png",
+			"specialtyLarge" : "bastille/heroes/melisa/skill15.png",
+			"large" : "bastille/heroes/melisa/HPL006PY.png",
+			"small" : "bastille/heroes/melisa/HPS006PY.png"
 		},
-		"spellbook": [
+		"spellbook" : [
 			"fireShield"
 		],
-		"army": [
+		"army" : [
 			{
-				"creature": "bodefender",
-				"max": 20,
-				"min": 15
+				"creature" : "bodefender",
+				"max" : 20,
+				"min" : 15
 			},
 			{
-				"creature": "bojaveliner",
-				"max": 8,
-				"min": 5
+				"creature" : "bojaveliner",
+				"max" : 8,
+				"min" : 5
 			},
 			{
-				"creature": "bobrute",
-				"max": 4,
-				"min": 2
+				"creature" : "bobrute",
+				"max" : 4,
+				"min" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "fireMagic"
+				"level" : "advanced",
+				"skill" : "fireMagic"
 			}
 		],
-		"specialty": {
-			"spellScalingPercentage": "fireShield",
-			"spellScalingVal": 3
+		"specialty" : {
+			"spellScalingPercentage" : "fireShield",
+			"spellScalingVal" : 3
 		}
 	}
 }

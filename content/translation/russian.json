@@ -1,0 +1,13 @@
+{
+	"mod.name": "Высокогорье",
+	"mod.heritage.name": "Высокогорье Heritage (2.27)",
+	"mod.heritage.description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
+	"mod.modern.name": "Высокогорье Modern",
+	"mod.modern.description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах.",
+	"mod.modern.gamebalance.name": "Баланс игры",
+	"mod.modern.gamebalance.description": "Баланс от фракции Хайлендс.",
+	"mod.modern.gamebalance.heroes.name": "Герои",
+	"mod.modern.gamebalance.heroes.description": "Измените баланс HotA для фракции Хайлендс.",
+	"mod.renaissance.name": "Высокогорье Renaissance (2.10)",
+	"mod.renaissance.description": "Новый город гномов в скадинавском стиле - Высокогорье, находящийся в заснеженных горах."
+}

@@ -1,7 +1,7 @@
 {
 	"name" : "Game balance",
 	"description" : "Balance from Highlands faction.",
-	"modType" : "Mechanics",
+	"modType" : "Compatibility",
 	"author" : "Ben Yan",
 	"contact" : "benyan9110@gmail.com",
 	"version" : "1.0",

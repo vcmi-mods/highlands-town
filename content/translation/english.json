@@ -1,6 +1,6 @@
 {
-	"mod.name" : "Highlands",
-	"mod.description" : "Highlands and Bastille: five generations in one mod. Modern is enabled by default. Choose one mutually exclusive generation in the launcher. Bastille Original requires Iceland terrain.",
+	"mod.name" : "Highlands & Bastille Legacy Collection",
+	"mod.description" : "Five historical editions of Highlands and Bastille for VCMI 1.8. Modern is enabled by default. Enable exactly one edition at a time. Bastille Original requires Iceland terrain.",
 	"mod.bastille.name" : "Bastille Original (1.11)",
 	"mod.bastille.description" : "Historical Bastille Original 1.11, restored for VCMI 1.8. Enable only one Highlands generation.",
 	"mod.classic.name" : "Highlands Classic (1.10)",
@@ -16,5 +16,19 @@
 	"mod.modern.gamebalance.heroes.name" : "Heroes",
 	"mod.modern.gamebalance.heroes.description" : "Change the HotA balance for Highlands faction.",
 	"mod.renaissance.name" : "Highlands Renaissance (2.10)",
-	"mod.renaissance.description" : "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation."
+	"mod.renaissance.description" : "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.00bastille.name" : "Bastille Original",
+	"mod.00bastille.description" : "Historical Bastille Original 1.11, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.01classic.name" : "Highlands Classic",
+	"mod.01classic.description" : "Historical Highlands Classic 1.10, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.02renaissance.name" : "Highlands Renaissance",
+	"mod.02renaissance.description" : "Historical Highlands Renaissance 2.10, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.03heritage.name" : "Highlands Heritage",
+	"mod.03heritage.description" : "Historical Highlands Heritage 2.27, restored for VCMI 1.8. Enable only one Highlands generation.",
+	"mod.04modern.name" : "Highlands Modern",
+	"mod.04modern.description" : "New town made by Ben Yan. New townscreen. Restored for VCMI 1.8. Standalone Runes; optional automatic Bulwark compatibility. Default generation. Selecting another generation disables this one.",
+	"mod.04modern.bulwarkcompat.name" : "Bulwark rune compatibility",
+	"mod.04modern.bulwarkcompat.description" : "Uses Bulwark Runes for Highlands rune spells when both factions are installed.",
+	"mod.04modern.hotagamebalance.name" : "HotA Game Balance Compatibility",
+	"mod.04modern.hotagamebalance.description" : "Adapts the existing Highlands Modern hero specialties to HotA Game Balance. Other balance values remain unchanged."
 }

@@ -11,5 +11,15 @@
 	"mod.modern.gamebalance.heroes.name": "Helden",
 	"mod.modern.gamebalance.heroes.description": "Ändert die Balance in HotA für die Hochland-Fraktion.",
 	"mod.renaissance.name": "Hochland Renaissance (2.10)",
-	"mod.renaissance.description": "Hochland Stadt"
+	"mod.renaissance.description": "Hochland Stadt",
+	"mod.01classic.name": "Hochland Classic",
+	"mod.01classic.description": "Hochland Stadt",
+	"mod.02renaissance.name": "Hochland Renaissance",
+	"mod.02renaissance.description": "Hochland Stadt",
+	"mod.03heritage.name": "Hochland Heritage",
+	"mod.03heritage.description": "Hochland Stadt",
+	"mod.04modern.name": "Hochland Modern",
+	"mod.04modern.description": "Hochland Stadt",
+	"mod.04modern.hotagamebalance.name": "Spielbalance",
+	"mod.04modern.hotagamebalance.description": "Ändert die Balance in HotA für die Hochland-Fraktion."
 }

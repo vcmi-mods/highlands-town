@@ -7,5 +7,11 @@
 	"mod.modern.gamebalance.name": "Équilibre du jeu",
 	"mod.modern.gamebalance.description": "Équilibre de la faction des Hautes Terres.",
 	"mod.modern.gamebalance.heroes.name": "Héros",
-	"mod.modern.gamebalance.heroes.description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres."
+	"mod.modern.gamebalance.heroes.description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres.",
+	"mod.03heritage.name": "Plateau Heritage",
+	"mod.03heritage.description": "La ville des hauts plateaux",
+	"mod.04modern.name": "Plateau Modern",
+	"mod.04modern.description": "La ville des hauts plateaux",
+	"mod.04modern.hotagamebalance.name": "Équilibre du jeu",
+	"mod.04modern.hotagamebalance.description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres."
 }

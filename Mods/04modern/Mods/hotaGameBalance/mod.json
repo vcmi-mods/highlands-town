@@ -1,0 +1,51 @@
+{
+	"name": "HotA Game Balance Compatibility",
+	"description": "Adapts the existing Highlands Modern hero specialties to HotA Game Balance. Other balance values remain unchanged.",
+	"modType": "Compatibility",
+	"author": "Kuririn, avatar, wnukos, Karyoplasma",
+	"contact": "http://forum.df2.ru/index.php?showtopic=32286",
+	"version": "1.1",
+	"heroes": [
+		"config/highlands/heroes.json"
+	],
+	"chinese": {
+		"name": "游戏平衡",
+		"description": "和HotA类似的英雄特长加成。"
+	},
+	"czech": {
+		"name": "Vyvážení hry",
+		"description": "Změňte vyváženost HotA pro frakci Highlands."
+	},
+	"german": {
+		"name": "Spielbalance",
+		"description": "Ändert die Balance in HotA für die Hochland-Fraktion."
+	},
+	"french": {
+		"name": "Équilibre du jeu",
+		"description": "Modifier l'équilibrage de HotA pour la faction des Hautes Terres."
+	},
+	"russian": {
+		"name": "Баланс игры",
+		"description": "Измените баланс HotA для фракции Хайлендс."
+	},
+	"polish": {
+		"name": "Balans gry (HotA)",
+		"description": "Zmiany z uwzględnieniem balansu HotA.",
+		"translations": [
+			"translation/highlandsHotaBalancePolish.json"
+		]
+	},
+	"depends": [
+		"highlands-town.04modern",
+		"hota.gamebalance.heroes"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"keepDisabled": true,
+	"english": {
+		"translations": [
+			"translation/highlandsHotaBalanceEnglish.json"
+		]
+	}
+}
